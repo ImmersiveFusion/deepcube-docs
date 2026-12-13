@@ -23,7 +23,7 @@ A search on **Traces** or **Logs** now stops after 20 seconds and says so, inste
 **Known Issues:**
 
 - A long range on a busy grid, such as 30 days, can reach the 20-second limit on **Traces** and show the message instead of traces.
-- In DeepCube, Tessa can answer that she is busy when she is not. We are working on a fix.
+- In DeepCube, Tessa may say she is busy for some questions. We are working on a fix.
 
 ### 4.0.31 <small>December 7, 2026</small> { id="4.0.31" }
 

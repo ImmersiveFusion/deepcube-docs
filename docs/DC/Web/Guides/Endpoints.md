@@ -24,7 +24,7 @@ The list reads every server span in the range, not only the last hour, and group
 | **p99** | The 99th percentile duration, estimated by the store. |
 | **Trend** | Requests per minute over the range, as a small line. A gap in the data is a break in the line, never a dip to 0. |
 
-A request counts as failed when its span's stage is Failed or it recorded an exception. A value nothing reported shows **No data**, never 0.
+A request counts as failed when its span was stored as Failed. A span that recorded an exception but was not stored as Failed does not count. A value nothing reported shows **No data**, never 0.
 
 !!! note "Share and Trend have their own limits"
     **Share** is worked out over the rows loaded so far, so it changes as more rows load. **Trend** is read from the request metrics by route and method, not by service, so a route that two services serve shows the same trend in both rows. When the trend cannot be read, the column says why.
@@ -55,7 +55,7 @@ The panel shows, from top to bottom:
 
 - **Opened from a service panel's Endpoints tab**, the panel says "Figures for this route in" followed by the service name, and its figures and charts are for that service only. See [Services](Services.md).
 - **The charts filter by method.** Only GET, POST, PUT, PATCH, DELETE, HEAD and OPTIONS routes are charted. For any other method the panel says **Not served yet**.
-- **The two error measures differ.** The **Errors** figure counts requests whose span failed or recorded an exception. The errors chart counts 5xx responses. The two can disagree.
+- **The two error measures differ.** The **Errors** figure counts requests whose span was stored as Failed. The errors chart counts 5xx responses. The two can disagree.
 - **The trace lists can be capped.** When more than 100 traces in the range mention the route, the panel says older traces through the route are not listed.
 - **No requests in the window.** When diagnostics read no requests through the route in the last hour of the range, the figures say **No requests through this route in this window**, and its traces are still listed below.
 

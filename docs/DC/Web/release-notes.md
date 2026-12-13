@@ -26,6 +26,7 @@ description: Version history for DeepCube&trade; Web, newest first.
 **Known Issues:**
 
 - The gallery's text is not translated yet, and shows in English whatever language you choose.
+- A rule-out made by someone else can take up to a minute to appear as a **Ruled out** mark on your map.
 
 ### 4.0.29 <small>December 6, 2026</small> { id="4.0.29" }
 

@@ -90,7 +90,7 @@ At the top: the trace ID with a copy button, then four figures.
 | Figure | What it shows |
 |--------|---------------|
 | **Duration** | The trace's total duration. |
-| **Status** | The own stage of the span the panel was opened from (from the list, the root span). It can differ from the list's rolled-up **Stage**. An error icon shows when that stage is **Failed** or a span recorded an exception. |
+| **Status** | The own stage of the span the panel was opened from (from the list, the root span). It can differ from the list's rolled-up **Stage**. An error icon shows when that stage is **Failed**. |
 | **Spans** | How many spans the panel read. |
 | **Services** | How many services the trace touched. |
 

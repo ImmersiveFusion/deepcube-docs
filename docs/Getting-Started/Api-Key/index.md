@@ -22,8 +22,8 @@ API keys authenticate your application's telemetry data with DeepCube. Each grid
 | **Endpoint** | `https://otlp.deepcube.ai:443` |
 | **Protocol** | gRPC only. OTLP over HTTP is not accepted |
 
-!!! warning "One API Key Per Application"
-    Each application grid must have its own unique API key. Using the same key for multiple applications will mix telemetry data together, making it difficult to analyze.
+!!! warning "One Grid Per Application"
+    Each grid has its own API key, and everything sent with that key lands in that grid. Give each application its own grid: sending several applications with one key mixes their telemetry together, making it difficult to analyze.
 
 ## Using Your API Key
 
@@ -54,7 +54,7 @@ Both actions are on the grid's **Instrument** page, in the **API key** step.
 | Action | What happens | Use it when |
 |--------|--------------|-------------|
 | **Rotate key** | The key stays the same, and apps using it keep sending | The key has expired. Rotating it lets the grid accept telemetry from it again |
-| **Delete key** | Apps using the key stop sending telemetry to this grid. Only a grid owner can delete a key | The key may have leaked |
+| **Delete key** | Apps using the key stop sending telemetry to this grid. A deleted key cannot be restored, and only a grid owner can delete one | The key may have leaked |
 
 If a key may have leaked:
 

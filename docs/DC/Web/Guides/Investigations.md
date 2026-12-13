@@ -30,7 +30,7 @@ Select **Start from what is open now** at the top of the page. DeepCube Web then
 
 A status line confirms the time range it saved. If the time range cannot be worked out, or the save fails, the line reads "The investigation could not be started. Try again."
 
-The first saved view holds the time range only. The page has no control to rename or delete an investigation.
+The first saved view holds the time range only. To rename an investigation, select the pencil beside its name in its panel, type the new name (1 to 128 characters), and press Enter or **Save**. The page has no control to delete an investigation.
 
 ## Read the Investigations list
 

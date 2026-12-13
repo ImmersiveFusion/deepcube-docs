@@ -8,11 +8,9 @@ API keys authenticate your application's telemetry data with DeepCube. Each grid
 
 ## Getting Your API Key
 
-1. Log in at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }, then go to **Administration → Grids**
-2. Click the **Instrument** button (:material-cog:) on your grid
-3. Copy your API key from the wizard
-
-![Grids](img/grids.png)
+1. Sign in at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }, open **Settings**, then **Grids**
+2. Choose **Instrument** on your grid
+3. Copy your API key from the **API key** step. If the grid has no key yet, choose **Generate key** first
 
 ## API Key Properties
 
@@ -46,20 +44,27 @@ See [Instrument Your Application](../../Instrument/index.md) for language-specif
 | Practice | Description |
 |----------|-------------|
 | **Don't commit to source control** | Use environment variables or secrets management |
-| **Rotate periodically** | Generate new keys if compromised |
+| **Delete a leaked key** | If a key may have leaked, delete it and generate a new one |
 | **Use separate keys per environment** | Different keys for dev, staging, production |
 
-## Regenerating API Keys
+## Rotating and Deleting API Keys
 
-If an API key is compromised:
+Both actions are on the grid's **Instrument** page, in the **API key** step.
 
-1. Go to your grid settings
-2. Click **Regenerate API Key**
-3. Update your application configuration
+| Action | What happens | Use it when |
+|--------|--------------|-------------|
+| **Rotate key** | The key stays the same, and apps using it keep sending | You want to renew the key without changing your applications |
+| **Delete key** | Apps using the key stop sending telemetry to this grid. Only a grid owner can delete a key | The key may have leaked |
+
+If a key may have leaked:
+
+1. Choose **Delete key**, and confirm
+2. Choose **Generate key** to create a new one
+3. Update your application configuration with the new key
 4. Deploy the change
 
-!!! note "Key Rotation"
-    After regenerating, the old key is immediately invalidated. Update your applications promptly to avoid data loss.
+!!! note "Telemetry stops until you deploy"
+    After you delete a key, the grid accepts no telemetry from apps that still use it. Deploy the new key promptly to avoid losing data.
 
 ## Next Steps
 

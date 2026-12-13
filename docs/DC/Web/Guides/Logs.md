@@ -121,7 +121,12 @@ When the read returns no lines at all, the panel says "No lines around this one.
 
 ## The search time limit
 
-A search on **Logs** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again." The same search will run out of time again, so narrow it before you retry: choose a shorter time range, or add a filter such as a service or a level.
+A search on **Logs** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again."
+
+The same search will run out of time again. Narrow it before you retry:
+
+- Choose a shorter time range
+- Pick a service or a level in the [facet column](#pick-values-in-the-facet-column)
 
 ## The request limit
 

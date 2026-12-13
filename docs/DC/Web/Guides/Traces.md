@@ -157,7 +157,13 @@ The same menu has **Hide in this view**, which removes this trace from the list 
 
 ## The search time limit
 
-A search on **Traces** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again." The same search will run out of time again, so narrow it before you retry: choose a shorter time range, or add a filter such as a service or **Errors only**.
+A search on **Traces** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again."
+
+The same search will run out of time again. Narrow it before you retry:
+
+- Choose a shorter time range
+- Pick a service in the [facet column](#pick-values-in-the-facet-column)
+- Turn on [**Errors only**](#narrow-the-list-with-facets-a-query-and-errors-only)
 
 ## The request limit
 

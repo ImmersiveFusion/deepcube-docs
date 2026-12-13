@@ -10,6 +10,20 @@ Recent updates and features across DeepCube. For complete version history, see t
 
 ## Latest Highlights
 
+### Phantoms Show Who Is Waiting (3D v1.27.0)
+
+A phantom now shows who is still sending into it, and turns into the missing service the moment it appears. A service that stops reading or answering is marked where it stands. Hover over a service to see the versions it has run in the last 14 days, and Tessa now asks every time before she uses her memory, your workspace or your preferences.
+
+| Feature | Description |
+|---------|-------------|
+| **Who Sends into a Phantom** | A phantom's screens list the services still sending into it, with status, rate and last activity |
+| **A Phantom Becomes the Real Service** | When the missing service appears, it takes over the phantom's platform, and anyone standing on it stays put |
+| **Marked Where It Stands** | A service that stops reading or answering goes dark on its own platform, and tables show it as **Phantom** |
+| **Version History** | A **Versions** list on hover, newest first, for the last 14 days |
+| **Tessa Asks Every Time** | Before she uses her memory, your workspace or your preferences, with her request in plain text |
+
+See the [1.27.0](DC/3D/release-notes.md#1.27.0) release notes for everything in this update.
+
 ### Status in Pattern and Symbol (3D v1.26.1, v1.26.0)
 
 Every trace, span and log block, and every service, now shows its state with a pattern and a symbol as well as a color, so you can tell Failed from Processed without telling red from green. In 1.26.1, Mosey tours a healthy grid instead of standing still, and a grid that refuses you entry says so.

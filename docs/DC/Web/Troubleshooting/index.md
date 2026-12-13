@@ -74,7 +74,7 @@ graph TD
 
 | Symptom | Cause | Resolution |
 |---------|-------|------------|
-| 401 Unauthorized response | Invalid or expired API key | Verify the key exists and is active in the portal under Grid Settings > API Keys. |
+| 401 Unauthorized response | Invalid or expired API key | In DeepCube Web, open **Settings**, then **Grids**, and choose **Instrument** on the grid to check the key. See [API Key setup](../../../Getting-Started/Api-Key/index.md). |
 | 403 Forbidden response | Key does not have access to the target grid | Ensure the API key is scoped to the correct grid. Create a new key if the scope is wrong. |
 | Key works in one environment but not another | Different keys per environment | Each environment (dev, staging, production) typically uses its own grid and API key. Verify you are using the correct key for each environment. |
 | "Rate limited" response (429) | Too many requests in a short period | Implement backoff and retry logic in your exporter. Check your subscription tier for rate limits. |

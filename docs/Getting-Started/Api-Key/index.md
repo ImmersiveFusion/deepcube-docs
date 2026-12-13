@@ -44,7 +44,7 @@ See [Instrument Your Application](../../Instrument/index.md) for language-specif
 | Practice | Description |
 |----------|-------------|
 | **Don't commit to source control** | Use environment variables or secrets management |
-| **Delete a leaked key** | If a key may have leaked, delete it and generate a new one |
+| **Delete a leaked key** | See [Rotating and Deleting API Keys](#rotating-and-deleting-api-keys) |
 | **Use separate keys per environment** | Different keys for dev, staging, production |
 
 ## Rotating and Deleting API Keys
@@ -53,7 +53,7 @@ Both actions are on the grid's **Instrument** page, in the **API key** step.
 
 | Action | What happens | Use it when |
 |--------|--------------|-------------|
-| **Rotate key** | The key stays the same, and apps using it keep sending | You want to renew the key without changing your applications |
+| **Rotate key** | The key stays the same, and apps using it keep sending | The key has expired. Rotating it lets the grid accept telemetry from it again |
 | **Delete key** | Apps using the key stop sending telemetry to this grid. Only a grid owner can delete a key | The key may have leaked |
 
 If a key may have leaked:
@@ -61,10 +61,7 @@ If a key may have leaked:
 1. Choose **Delete key**, and confirm
 2. Choose **Generate key** to create a new one
 3. Update your application configuration with the new key
-4. Deploy the change
-
-!!! note "Telemetry stops until you deploy"
-    After you delete a key, the grid accepts no telemetry from apps that still use it. Deploy the new key promptly to avoid losing data.
+4. Deploy the change promptly: until you do, the grid accepts no telemetry from those applications
 
 ## Next Steps
 

@@ -10,7 +10,7 @@ description: Version history for DeepCube&trade; Web, newest first.
 
 **Introduction:**
 
-Everything since 4.0.28 is in this update, including the changes from 4.0.29 and 4.0.30, which did not reach production on their own. **Explore live grids** in the menu opens a gallery of live demo grids. Services that someone ruled out in an investigation are now marked on the service map. The Metrics page lists the metrics your services report again.
+**Explore live grids** in the menu opens a gallery of live demo grids. Services that someone ruled out in an investigation are now marked on the service map.
 
 **New Features:**
 
@@ -22,15 +22,24 @@ Everything since 4.0.28 is in this update, including the changes from 4.0.29 and
 - **A New Welcome**: The first-visit welcome offers **See a live system**, which opens a live demo grid, and **Get your own grid**. **Choose a grid** appears once you have a grid of your own.
 - **Organization, Not Tenant**: The Settings and Profile pages now say organization where they said tenant, and the Settings group is called **Your setup**. The Platform API still says `tenant`.
 - **Contrast Themes**: The service map and its view switch are readable in Windows contrast themes.
+
+**Known Issues:**
+
+- The gallery's text is not translated yet, and shows in English whatever language you choose.
+
+### 4.0.29 <small>December 6, 2026</small> { id="4.0.29" }
+
+**Introduction:**
+
+The Metrics page lists the metrics your services report again, and messaging charts no longer show a 0 they did not measure.
+
+**Improvements:**
+
 - **Known Metrics on the Metrics Page**: The list of metrics your services report that no chart covers yet loads again. It lists the metrics DeepCube knows by name, from the last 24 hours of the range. Metrics your services define themselves are not listed yet.
 
 **Bug Fixes:**
 
 - Fixed three messaging charts, **Lost Producer Requests**, **Producer Requests** and **Consumer Executes**, showing 0 when no messaging metric had arrived. They now show no data.
-
-**Known Issues:**
-
-- The gallery is in English in every language.
 
 ### 4.0.28 <small>December 4, 2026</small> { id="4.0.28" }
 
@@ -78,11 +87,11 @@ An owner can now delete a grid's API key. Rotating a key keeps it working. Tessa
 
 **New Features:**
 
-- **Delete a Grid's API Key**: On a grid's **Instrument** page in **Settings**, an owner can choose **Delete key**. Apps using the key stop sending telemetry to the grid; to send again, generate a new key and update them. In the Platform API, `DELETE /api-keys/grids/{gridSecondaryId}/{name}` deletes a key, needs the `manage` scope and an owner, and answers `204`.
+- **Delete a Grid's API Key**: On a grid's **Instrument** page in **Settings**, an owner can choose **Delete key**. Apps using the key stop sending telemetry to the grid. In the Platform API, `DELETE /api-keys/grids/{gridSecondaryId}/{name}` deletes a key, needs the `manage` scope and an owner, and answers `204`.
 
 **Improvements:**
 
-- **Rotating Keeps the Key**: Rotating a grid's key keeps the same key, so apps using it keep sending. If a key may have leaked, delete it and create a new one.
+- **Rotating Keeps the Key**: Rotating a grid's key keeps the same key, so apps using it keep sending. See [API Keys](../../Getting-Started/Api-Key/index.md) for when to rotate and when to delete.
 - **Demo Grids**: Home on a public demo grid no longer offers to instrument it.
 
 **Bug Fixes:**
@@ -101,10 +110,10 @@ This update includes the changes from 4.0.24, which did not reach production on 
 
 - **Sign-In in Your Theme**: The sign-in page at id.deepcube.ai opens in the theme you chose in DeepCube Web: **System**, **Light** or **Dark**.
 - **Lost Traces Say Why**: On **Traces**, a Lost trace keeps its amber label and shows **missing spans** beside it. In the trace panel, its status reads **Lost, missing spans**.
-- Security fixes.
 
 **Bug Fixes:**
 
+- Security fixes.
 - Fixed every paid plan reading FREE in the plan picker during sign-up and in **Settings**. Only the free Start plan reads free.
 
 ### 4.0.23 <small>November 17, 2026</small> { id="4.0.23" }
@@ -118,6 +127,9 @@ Opening DeepCube Web while signed out now takes you straight to sign-in, and the
 - **Straight to Sign-In**: Opening web.deepcube.ai while signed out takes you straight to sign-in.
 - **First-Run Wording**: The welcome, Home before your first grid, and Quick Start have new wording. On Home, **Set up my grid** starts Quick Start.
 - **An Email for Receipts**: Quick Start now asks for an email for receipts and account notices, and needs it to continue.
+
+**Bug Fixes:**
+
 - Security fixes.
 
 ### 4.0.22 <small>November 17, 2026</small> { id="4.0.22" }

@@ -14,13 +14,16 @@ A search on **Traces** or **Logs** now stops after 20 seconds and says so, inste
 
 **Improvements:**
 
-- **Searches Stop in Time**: A search on **Traces** or **Logs** that cannot finish within 20 seconds now stops and says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again." In the Platform API, `POST /apm/traces/{gridSecondaryId}` and `POST /apm/logs/{gridSecondaryId}` answer `504` with the code `QUERY_TIMEOUT` and `timeoutSeconds`. The same search will run out of time again, so narrow it before you retry.
+- **Searches Stop in Time**: A search on **Traces** or **Logs** that cannot finish within 20 seconds now stops and says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again." In the Platform API, `POST /apm/traces/{gridSecondaryId}` and `POST /apm/logs/{gridSecondaryId}` answer `504` with the code `QUERY_TIMEOUT` and `timeoutSeconds`; send a narrower request rather than the same one again.
+
+**Bug Fixes:**
+
 - Security fixes.
 
 **Known Issues:**
 
 - A long range on a busy grid, such as 30 days, can reach the 20-second limit on **Traces** and show the message instead of traces.
-- In DeepCube, Tessa can answer that she is busy. A fix follows in the next release.
+- In DeepCube, Tessa can answer that she is busy when she is not. We are working on a fix.
 
 ### 4.0.31 <small>December 7, 2026</small> { id="4.0.31" }
 

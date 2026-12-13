@@ -6,6 +6,40 @@ description: Version history for DeepCube&trade;, newest first. Entries keep the
 
 ## Version History
 
+### 1.27.0 <small>December 1, 2026</small> { id="1.27.0" }
+
+**Introduction:**
+
+Everything since 1.26.1 is in this update. A phantom now shows who is still sending into it, and when the missing service appears, the phantom turns into it in place. A service that stops reading or answering is marked where it stands. Hover over a service to see which versions it has run in the last 14 days. Tessa now asks every time before she uses her memory, your workspace or your preferences, and her request is shown in plain text.
+
+**New Features:**
+
+- **Who Sends into a Phantom**: A phantom's screens now list the services still sending into it (its callers, or the publishers of a queue), with each one's status, rate and last activity. If a list is empty, the screen says why, for example "No caller seen yet". The nameplate shows how long the phantom has gone unread or unanswered.
+- **A Phantom Becomes the Real Service**: When the missing service appears, it takes over the phantom's platform, and anyone standing on it stays where they are. If the service already has a platform of its own, the two merge and you are carried to it.
+- **Marked Where It Stands**: A service that stops reading its queue, or stops answering, now goes dark on its own platform and is restored when it recovers. Tables show its status as **Phantom**.
+- **Version History**: Hover over a service to see a **Versions** list, newest first, covering the last 14 days, with the current version marked. The list is empty during a replay.
+
+**Improvements:**
+
+- **Clearer Phantom Notices**: A new phantom is announced as "Phantom found:" followed by the service's display name. When there are more phantoms than DeepCube shows, a notice says how many it is showing and that more were found.
+- **Tessa Asks Every Time**: Before she reads or saves her memory, uses your workspace or changes a preference, Tessa now asks every time. One yes no longer covers the rest of the session, and the 24-hour allowance for saving to your memory, introduced in [1.25.1](#1.25.1), no longer applies.
+- **Requests in Plain Text**: Her request dialog shows the tool's name on its own line, what she wants to send to it, who asked, and the risk. Requests wait their turn, so a new one never changes a dialog you are reading.
+- **Safer Links in the Chat**: The chat no longer shows images from Tessa's replies, and opens only web addresses, after asking you first. Links in the console ask first too, and show the full address.
+- **Where Am I**: When DeepCube cannot place you, it now says "Location unknown".
+- Security fixes.
+
+**Bug Fixes:**
+
+- Fixed a phantom DeepCube had found turning into an ordinary service once its callers were drawn, when it could show "0/m (from callers)", turn red, and be redrawn.
+- Fixed Recent Errors, Recent Logs and other table screens stopping updating after you left a platform and came back. Rows from before you left can still show for 5 to 10 seconds.
+
+**Known Issues:**
+
+- In Tessa's request dialog, lines can draw over each other, and a dialog can draw under the chat window.
+- A request too long to show in full can only be denied. Some non-Latin characters can show blank in the dialog, and a greyed-out **Allow** does not say why.
+- The **Where am I** banner cuts off long names, and can name the wrong platform.
+- The known issues listed for [1.26.0](#1.26.0) still apply.
+
 ### 1.26.1 <small>November 24, 2026</small> { id="1.26.1" }
 
 **Introduction:**

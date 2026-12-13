@@ -99,8 +99,8 @@ Elevate your application monitoring and management with the stability, scalabili
 
 The first change of grid plan on a subscription is free. After that, each change of grid plan
 carries a plan change fee; see the [pricing page](https://www.immersivefusion.com/pricing){ target="_blank" }
-for the current amount. Moving to Start, adding a grid and removing it never carry the fee, and
-neither does adjusting the node count within the same tier.
+for the current amount. Moving to Start, adding a grid to a subscription that has only Tessa, and
+removing the grid never carry the fee. Adjusting the node count within the same tier does not either.
 
 ### Upgrading
 

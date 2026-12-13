@@ -6,6 +6,22 @@ description: Version history for DeepCube&trade;, newest first. Entries keep the
 
 ## Version History
 
+### 1.27.2 <small>December 6, 2026</small> { id="1.27.2" }
+
+**Introduction:**
+
+Everything since 1.27.0 is in this update. DeepCube now keeps you signed in through a long session, asks once if it cannot, and brings live data back after a dropped connection without a restart.
+
+**Bug Fixes:**
+
+- Fixed your sign-in being renewed only after it had already expired. DeepCube now renews it about a minute before it expires, and keeps trying if a renewal fails. A network failure or a timeout keeps you signed in while it retries.
+- Fixed a lost sign-in leaving you signed out with no prompt. DeepCube now shows the **Authentication** dialog once. Your browser opens only when you choose **Retry Login**, and if that fails, the dialog opens again.
+- Fixed live data not coming back after the connection dropped. It now reconnects once you are signed in again, without a restart.
+
+**Known Issues:**
+
+- The known issues listed for [1.27.0](#1.27.0) still apply.
+
 ### 1.27.0 <small>December 1, 2026</small> { id="1.27.0" }
 
 **Introduction:**

@@ -10,9 +10,9 @@ Recent updates and features across DeepCube. For complete version history, see t
 
 ## Latest Highlights
 
-### Phantoms Show Who Is Waiting (3D v1.27.0)
+### Phantoms Show Who Is Waiting (3D v1.27.2, v1.27.0)
 
-A phantom now shows who is still sending into it, and turns into the missing service the moment it appears. A service that stops reading or answering is marked where it stands. Hover over a service to see the versions it has run in the last 14 days, and Tessa now asks every time before she uses her memory, your workspace or your preferences.
+A phantom now shows who is still sending into it, and turns into the missing service when it appears. A service that stops reading or answering is marked where it stands. Hover over a service to see the versions it has run in the last 14 days, and Tessa now asks every time before she uses her memory, your workspace or your preferences.
 
 | Feature | Description |
 |---------|-------------|
@@ -21,8 +21,9 @@ A phantom now shows who is still sending into it, and turns into the missing ser
 | **Marked Where It Stands** | A service that stops reading or answering goes dark on its own platform, and tables show it as **Phantom** |
 | **Version History** | A **Versions** list on hover, newest first, for the last 14 days |
 | **Tessa Asks Every Time** | Before she uses her memory, your workspace or your preferences, with her request in plain text |
+| **Signed In and Reconnected (1.27.2)** | Your sign-in renews before it expires, a lost sign-in asks once, and live data comes back after a dropped connection |
 
-See the [1.27.0](DC/3D/release-notes.md#1.27.0) release notes for everything in this update.
+See the [1.27.2](DC/3D/release-notes.md#1.27.2) and [1.27.0](DC/3D/release-notes.md#1.27.0) release notes for everything in these updates.
 
 ### Status in Pattern and Symbol (3D v1.26.1, v1.26.0)
 
@@ -126,6 +127,11 @@ Tessa gains extensible capabilities and the ability to analyze images.
 ---
 
 ## Recent Updates
+
+### December 2026
+
+- **3D v1.27.2**: Your sign-in renews before it expires; a lost sign-in asks once; live data comes back after a dropped connection without a restart ([release notes](DC/3D/release-notes.md#1.27.2))
+- **3D v1.27.0**: Phantoms show who sends into them and turn into the real service in place; a Versions list on hover; Tessa asks every time before she uses her memory, your workspace or your preferences ([release notes](DC/3D/release-notes.md#1.27.0))
 
 ### November 2026
 

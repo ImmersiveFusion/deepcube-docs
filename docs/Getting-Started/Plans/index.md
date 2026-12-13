@@ -97,9 +97,10 @@ Elevate your application monitoring and management with the stability, scalabili
 
 ## Changing Plans
 
-Moving between tiers carries a one-time fee; adjusting node count within the
-same tier does not. See the [pricing page](https://www.immersivefusion.com/pricing)
-for the current amount.
+The first change of grid plan on a subscription is free. After that, each change of grid plan
+carries a plan change fee; see the [pricing page](https://www.immersivefusion.com/pricing){ target="_blank" }
+for the current amount. Moving to Start, adding a grid and removing it never carry the fee, and
+neither does adjusting the node count within the same tier.
 
 ### Upgrading
 
@@ -134,8 +135,8 @@ Downgrade at the end of your billing cycle:
 |------|--------|
 | Start (Free) | :material-check: Active |
 | Visualize | :material-check: Active |
-| Analyze | :material-clock: Coming Soon |
-| Fuse | :material-clock: Coming Soon |
+| Analyze | By inquiry: [Talk to us](mailto:sales@immersivefusion.com) |
+| Fuse | By inquiry: [Talk to us](mailto:sales@immersivefusion.com) |
 
 ## Questions?
 

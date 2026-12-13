@@ -88,12 +88,14 @@ An owner can now delete a grid's API key. Rotating a key keeps it working. Tessa
 
 **New Features:**
 
-- **Delete a Grid's API Key**: On a grid's **Instrument** page in **Settings**, an owner can choose **Delete key**. Apps using the key stop sending telemetry to the grid. In the Platform API, `DELETE /api-keys/grids/{gridSecondaryId}/{name}` deletes a key, needs the `manage` scope and an owner, and answers `204`.
+- **Delete a Grid's API Key**: On a grid's **Instrument** page in **Settings**, an owner can choose **Delete key**. Apps using the key stop sending telemetry to the grid within about a minute. In the Platform API, `DELETE /api-keys/grids/{gridSecondaryId}/{name}` deletes a key, needs the `manage` scope and an owner, and answers `204`.
 
 **Improvements:**
 
 - **Rotating Keeps the Key**: Rotating a grid's key keeps the same key, so apps using it keep sending. See [API Keys](../../Getting-Started/Api-Key/index.md) for when to rotate and when to delete.
 - **Demo Grids**: Home on a public demo grid no longer offers to instrument it.
+- **Plans Sold by Inquiry**: Plan cards for plans sold by inquiry now say **By inquiry**, with **Talk to us**, instead of **Coming soon**.
+- **A Start Free Address**: https://web.deepcube.ai/?start=free opens the sign-up page, instead of sign-in.
 
 **Bug Fixes:**
 
@@ -105,12 +107,13 @@ An owner can now delete a grid's API key. Rotating a key keeps it working. Tessa
 
 **Introduction:**
 
-This update includes the changes from 4.0.24, which did not reach production on its own. The sign-in page now opens in your theme, a Lost trace says what is missing, and paid plans no longer read FREE when you choose one.
+This update includes the changes from 4.0.24, which did not reach production on its own. The first change of grid plan is free, the sign-in page opens in your theme, a Lost trace says what is missing, and paid plans no longer read FREE when you choose one.
 
 **Improvements:**
 
 - **Sign-In in Your Theme**: The sign-in page at id.deepcube.ai opens in the theme you chose in DeepCube Web: **System**, **Light** or **Dark**.
 - **Lost Traces Say Why**: On **Traces**, a Lost trace keeps its amber label and shows **missing spans** beside it. In the trace panel, its status reads **Lost, missing spans**.
+- **The First Grid-Plan Change Is Free**: The first change of grid plan on a subscription carries no plan change fee; the fee applies from the second change. Moving to Start, adding a grid and removing it never carry it. In the Platform API, `GET /subscriptions/{subscriptionSecondaryId}` returns `freeGridPlanChangesRemaining`, and `PUT` can answer `409` with the code `GRID_PLAN_CHANGE_CONFLICT` when another plan change was saved first: read the subscription again and retry.
 
 **Bug Fixes:**
 

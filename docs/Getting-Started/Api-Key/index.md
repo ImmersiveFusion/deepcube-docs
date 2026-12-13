@@ -54,7 +54,7 @@ Both actions are on the grid's **Instrument** page, in the **API key** step.
 | Action | What happens | Use it when |
 |--------|--------------|-------------|
 | **Rotate key** | The key stays the same, and apps using it keep sending | The key has expired. Rotating it lets the grid accept telemetry from it again |
-| **Delete key** | Apps using the key stop sending telemetry to this grid. A deleted key cannot be restored, and only a grid owner can delete one | The key may have leaked |
+| **Delete key** | Apps using the key stop sending telemetry to this grid. To send again, generate a new key and update them. Only a grid owner can delete a key | The key may have leaked |
 
 If a key may have leaked:
 

@@ -155,6 +155,10 @@ The trace panel's header has a **Rule this out** button. Its menu offers to rule
 
 The same menu has **Hide in this view**, which removes this trace from the list without saving anything: only the page's link carries it. Hidden traces are listed under the query bar as "Hidden in this view, not saved"; select one to show it again. If you can only read the grid, the menu offers **Hide in this view** alone.
 
+## The search time limit
+
+A search on **Traces** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again." The same search will run out of time again, so narrow it before you retry: choose a shorter time range, or add a filter such as a service or **Errors only**.
+
 ## The request limit
 
 Traces, logs and snapshots share one request limit per person, per minute, with the Endpoints page, the list of metrics on the Metrics page, the service list and map, and a service's versions. When it is reached, the views keep their last data and say so.

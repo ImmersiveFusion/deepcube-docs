@@ -6,6 +6,144 @@ description: Version history for DeepCube&trade; Web, newest first.
 
 ## Version History
 
+### 4.0.31 <small>December 7, 2026</small> { id="4.0.31" }
+
+**Introduction:**
+
+Everything since 4.0.28 is in this update, including the changes from 4.0.29 and 4.0.30, which did not reach production on their own. **Explore live grids** in the menu opens a gallery of live demo grids. Services that someone ruled out in an investigation are now marked on the service map. The Metrics page lists the metrics your services report again.
+
+**New Features:**
+
+- **Explore Live Grids**: **Explore live grids** in the menu opens a gallery of our demo grids, which you can filter by topic. **Live** grids are streaming now. **Interactive** grids stay empty until you start a scenario. **Make your own** takes you to sign-up or to Quick Start.
+- **Ruled Out on the Map**: On **Services**, a service that someone ruled out in an investigation carries a **Ruled out** mark on the map and in the table. A grid with a current rule-out opens on the map.
+
+**Improvements:**
+
+- **A New Welcome**: The first-visit welcome offers **See a live system**, which opens a live demo grid, and **Get your own grid**. **Choose a grid** appears once you have a grid of your own.
+- **Organization, Not Tenant**: The Settings and Profile pages now say organization where they said tenant, and the Settings group is called **Your setup**. The Platform API still says `tenant`.
+- **Contrast Themes**: The service map and its view switch are readable in Windows contrast themes.
+- **Known Metrics on the Metrics Page**: The list of metrics your services report that no chart covers yet loads again. It lists the metrics DeepCube knows by name, from the last 24 hours of the range. Metrics your services define themselves are not listed yet.
+
+**Bug Fixes:**
+
+- Fixed three messaging charts, **Lost Producer Requests**, **Producer Requests** and **Consumer Executes**, showing 0 when no messaging metric had arrived. They now show no data.
+
+**Known Issues:**
+
+- The gallery is in English in every language.
+
+### 4.0.28 <small>December 4, 2026</small> { id="4.0.28" }
+
+**Introduction:**
+
+A new account now opens on Home. A public grid's Home reads as a tour, and the Platform API's version history follows a service through its renames. If you call `service-versions` from a script or the C# SDK, read **Breaking Changes** first.
+
+**Breaking Changes:**
+
+- **Version History Is Capped**: `GET /apm/grids/{gridSecondaryId}/service-versions` now returns at most 50 versions for each reported service name, the newest ones, and marks a capped row with `serviceVersionsCapped`. It cuts `version` at 128 characters and marks it with `versionTruncated`. In the C# SDK, the generated client has a new last argument, `nodeId`: pass `null` to keep the old behaviour. TypeScript calls are unchanged.
+- **Plans Sold by Inquiry**: Adding a plan that is sold by inquiry through the Platform API now returns `422` with the code `PLAN_BY_INQUIRY`, the plans' names and the address to contact.
+
+**Improvements:**
+
+- **Version History Through Renames (Platform API)**: Pass `nodeId` to `service-versions` to read one service's versions across its renames. Rows add `resolvedNodeId`, `resolvedServiceName` and `currentForNode`, and the page adds `resolution` and `readCapped`. After a rollback, the current version is the one rolled back to.
+- **New Accounts Open on Home**: After sign-up, DeepCube Web opens on Home with the welcome, not on the page this browser showed last.
+- **Public Grids Read as a Tour**: A public grid's Home says it is read only and offers **Get your own grid**, instead of the setup steps.
+- **Quick Start Plan Step**: The plan step shows your grid and Tessa in two sections, and every plan card has the same rows.
+
+**Bug Fixes:**
+
+- Fixed an investigation name over 128 characters failing with `500`. It now returns `400` with the code `VALIDATION_FAILED`.
+
+### 4.0.27 <small>November 29, 2026</small> { id="4.0.27" }
+
+**Introduction:**
+
+Home no longer mistakes a quiet grid for a new one, and version history answers for long ranges. A span now counts as an error only when it was stored as failed, so some error rates can drop.
+
+**Improvements:**
+
+- **Errors Follow the Stored Stage**: A span counts as an error only when it was stored as failed. A span that only recorded an exception event no longer counts, so endpoint and service error rates can be lower where that was common.
+- **The Demo Opens a Live Grid**: The welcome, Home and the **Demo** button now open a live demo grid.
+
+**Bug Fixes:**
+
+- Fixed Home saying a grid was waiting for its first telemetry after an hour without data. It now looks back 7 days.
+- Fixed version history not answering for a 14-day range.
+
+### 4.0.26 <small>November 25, 2026</small> { id="4.0.26" }
+
+**Introduction:**
+
+An owner can now delete a grid's API key. Rotating a key keeps it working. Tessa no longer stops partway through a diagnosis because she has reached a rate limit.
+
+**New Features:**
+
+- **Delete a Grid's API Key**: On a grid's **Instrument** page in **Settings**, an owner can choose **Delete key**. Apps using the key stop sending telemetry to the grid; to send again, generate a new key and update them. In the Platform API, `DELETE /api-keys/grids/{gridSecondaryId}/{name}` deletes a key, needs the `manage` scope and an owner, and answers `204`.
+
+**Improvements:**
+
+- **Rotating Keeps the Key**: Rotating a grid's key keeps the same key, so apps using it keep sending. If a key may have leaked, delete it and create a new one.
+- **Demo Grids**: Home on a public demo grid no longer offers to instrument it.
+
+**Bug Fixes:**
+
+- Fixed Tessa stopping partway through a diagnosis because her chat and diagnostics requests reached the rate limit. These limits are now higher, and are counted per person.
+- Fixed callers using a personal access token sharing one rate limit per IP address. Each person now has their own.
+- Every rate-limited response (`429`) now carries `Retry-After`.
+
+### 4.0.25 <small>November 23, 2026</small> { id="4.0.25" }
+
+**Introduction:**
+
+This update includes the changes from 4.0.24, which did not reach production on its own. The sign-in page now opens in your theme, a Lost trace says what is missing, and paid plans no longer read FREE when you choose one.
+
+**Improvements:**
+
+- **Sign-In in Your Theme**: The sign-in page at id.deepcube.ai opens in the theme you chose in DeepCube Web: **System**, **Light** or **Dark**.
+- **Lost Traces Say Why**: On **Traces**, a Lost trace keeps its amber label and shows **missing spans** beside it. In the trace panel, its status reads **Lost, missing spans**.
+- Security fixes.
+
+**Bug Fixes:**
+
+- Fixed every paid plan reading FREE in the plan picker during sign-up and in **Settings**. Only the free Start plan reads free.
+
+### 4.0.23 <small>November 17, 2026</small> { id="4.0.23" }
+
+**Introduction:**
+
+Opening DeepCube Web while signed out now takes you straight to sign-in, and the first screens a new user sees have new wording.
+
+**Improvements:**
+
+- **Straight to Sign-In**: Opening web.deepcube.ai while signed out takes you straight to sign-in.
+- **First-Run Wording**: The welcome, Home before your first grid, and Quick Start have new wording. On Home, **Set up my grid** starts Quick Start.
+- **An Email for Receipts**: Quick Start now asks for an email for receipts and account notices, and needs it to continue.
+- Security fixes.
+
+### 4.0.22 <small>November 17, 2026</small> { id="4.0.22" }
+
+**Introduction:**
+
+A fix for first-time visitors, and one change for API callers who save a position.
+
+**Breaking Changes:**
+
+- **Saving a Position Needs `If-Match` (Platform API)**: Once a position exists, `PUT /users/me/positions/{gridSecondaryId}` needs the `If-Match` header with the `etag` you read. Without it, the answer is `428` with the code `PRECONDITION_REQUIRED`. With an out-of-date value, it is `412` with the code `PRECONDITION_FAILED`. Nothing is saved in either case.
+
+**Bug Fixes:**
+
+- Fixed web.deepcube.ai never finishing loading for some first-time visitors who were not signed in.
+
+### 4.0.21 <small>November 16, 2026</small> { id="4.0.21" }
+
+**Introduction:**
+
+You can now rename an investigation.
+
+**New Features:**
+
+- **Rename an Investigation**: In the investigation's panel, select the pencil beside its name, type a new one, and press Enter or **Save**. A name is 1 to 128 characters, and everyone on the grid sees the new name at once. In the Platform API, `PATCH /apm/tracks/{trackSecondaryId}` with `{ "name": "..." }` renames it, and an invalid name answers `400` with the code `VALIDATION_FAILED`.
+
 ### 4.0.20 <small>November 15, 2026</small> { id="4.0.20" }
 
 **Introduction:**

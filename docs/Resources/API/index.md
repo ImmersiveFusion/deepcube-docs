@@ -20,8 +20,8 @@ The current API version is **2.0**. Send it in the `X-Api-Version` header on eve
 X-Api-Version: 2.0
 ```
 
-!!! warning "Version Required"
-    Requests without a version specifier will be rejected with `400 Bad Request`.
+!!! note "Always send the version"
+    A request without `X-Api-Version` is served as the default version, 2.0. Send the header on every request, so your client stays on the version you tested against when a new one ships.
 
 ## Authentication
 
@@ -36,7 +36,7 @@ These parameters appear across multiple endpoints:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `gridSecondaryId` | `string` (UUID) | Identifies the Grid containing your telemetry data |
-| `X-Api-Version` | `string` (header) | API version - currently `2.0` |
+| `X-Api-Version` | `string` | API version, sent as a header - currently `2.0` |
 | `rangeStart` | `datetime` (ISO 8601) | Start of the time window for queries |
 | `rangeEnd` | `datetime` (ISO 8601) | End of the time window for queries |
 

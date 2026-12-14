@@ -119,6 +119,15 @@ The log panel is one view, without tabs. From top to bottom:
 
 When the read returns no lines at all, the panel says "No lines around this one." When only this line came back, it is shown alone, with 0 before and 0 after.
 
+## The search time limit
+
+A search on **Logs** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again."
+
+The same search will run out of time again. Narrow it before you retry:
+
+- Choose a shorter time range
+- Pick a service or a level in the [facet column](#pick-values-in-the-facet-column)
+
 ## The request limit
 
 Traces, logs, snapshots, endpoints, metrics, the Services list and map, and service versions share one request limit per person, per minute. When it is reached, the views keep their last data and say so.

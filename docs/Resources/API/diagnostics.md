@@ -22,12 +22,13 @@ GET /apm/diagnostics/{gridSecondaryId}/health
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/health?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/health" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -93,12 +94,13 @@ GET /apm/diagnostics/{gridSecondaryId}/alerts
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `rangeStart` | query | `string` (date-time) | No | Start of the window. Defaults to 15 minutes ago |
 | `rangeEnd` | query | `string` (date-time) | No | End of the window. Defaults to now. A window longer than one hour is shortened to the hour ending here |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/alerts?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/alerts" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -150,12 +152,13 @@ GET /apm/diagnostics/{gridSecondaryId}/diagnosis
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/diagnosis?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/diagnosis" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -211,12 +214,13 @@ GET /apm/diagnostics/{gridSecondaryId}/pressure
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/pressure?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/pressure" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -264,12 +268,13 @@ GET /apm/diagnostics/{gridSecondaryId}/trends
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/trends?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/trends" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -321,12 +326,13 @@ GET /apm/diagnostics/{gridSecondaryId}/services
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/services?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/services" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -398,12 +404,13 @@ GET /apm/diagnostics/{gridSecondaryId}/timeline
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/timeline?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/timeline" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -460,12 +467,13 @@ GET /apm/diagnostics/{gridSecondaryId}/service/{serviceName}
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `serviceName` | path | `string` | Yes | Name of the service to inspect |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/service/payment-service?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/service/payment-service" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -534,12 +542,13 @@ GET /apm/diagnostics/{gridSecondaryId}/slowest-endpoints
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/slowest-endpoints?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/slowest-endpoints" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -600,12 +609,13 @@ GET /apm/diagnostics/{gridSecondaryId}/changes
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/changes?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/changes" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -663,12 +673,13 @@ GET /apm/diagnostics/{gridSecondaryId}/compare
 | `currentEnd` | query | `datetime` (ISO 8601) | Yes | End of the current window |
 | `baselineStart` | query | `datetime` (ISO 8601) | Yes | Start of the baseline window |
 | `baselineEnd` | query | `datetime` (ISO 8601) | Yes | End of the baseline window |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/compare?currentStart=2026-04-03T09:30:00Z&currentEnd=2026-04-03T10:30:00Z&baselineStart=2026-04-02T09:30:00Z&baselineEnd=2026-04-02T10:30:00Z&api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/3fa85f64-5717-4562-b3fc-2c963f66afa6/compare?currentStart=2026-04-03T09:30:00Z&currentEnd=2026-04-03T10:30:00Z&baselineStart=2026-04-02T09:30:00Z&baselineEnd=2026-04-02T10:30:00Z" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 

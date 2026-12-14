@@ -22,7 +22,7 @@ POST /apm/traces/{gridSecondaryId}
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Request Body
 
@@ -44,7 +44,8 @@ POST /apm/traces/{gridSecondaryId}
 ### Example Request
 
 ```bash
-curl -X POST "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6?api-version=2.0" \
+curl -X POST "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -94,12 +95,13 @@ GET /apm/traces/{gridSecondaryId}/details/{spanId}
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `spanId` | path | `string` | Yes | Span identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/details/span-001?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/details/span-001" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -142,12 +144,13 @@ GET /apm/traces/{gridSecondaryId}/filters
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/filters?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/filters" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -190,12 +193,13 @@ GET /apm/traces/{gridSecondaryId}/correlations/{traceId}/spans
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `traceId` | path | `string` | Yes | Distributed trace identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/spans?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/spans" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -255,12 +259,13 @@ GET /apm/traces/{gridSecondaryId}/correlations/{traceId}/logs
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `traceId` | path | `string` | Yes | Distributed trace identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/logs?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/logs" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -301,12 +306,13 @@ GET /apm/traces/{gridSecondaryId}/correlations/{traceId}/errors
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `traceId` | path | `string` | Yes | Distributed trace identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/errors?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/correlations/abc123def456789012345678/errors" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -347,12 +353,13 @@ GET /apm/traces/{gridSecondaryId}/spans/{spanId}/tags
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `spanId` | path | `string` | Yes | Span identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/spans/span-001/tags?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/spans/span-001/tags" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -390,12 +397,13 @@ GET /apm/traces/{gridSecondaryId}/spans/{spanId}/events
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `spanId` | path | `string` | Yes | Span identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/spans/span-001/events?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/traces/3fa85f64-5717-4562-b3fc-2c963f66afa6/spans/span-001/events" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 

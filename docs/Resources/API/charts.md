@@ -23,12 +23,13 @@ GET /apm/charts/{gridSecondaryId}/charts/{chartSecondaryId}
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `chartSecondaryId` | path | `string` (UUID) | Yes | Chart identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -66,12 +67,13 @@ GET /apm/charts/{gridSecondaryId}/charts/{chartId}/render
 | `width` | query | `integer` | No | Image width in pixels (default: 800) |
 | `height` | query | `integer` | No | Image height in pixels (default: 400) |
 | `theme` | query | `string` | No | Color theme - `dark` or `light` (default: `dark`) |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef/render?width=1200&height=600&theme=dark&api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef/render?width=1200&height=600&theme=dark" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   --output chart.png
 ```
@@ -106,12 +108,13 @@ GET /apm/charts/{gridSecondaryId}/charts/{chartId}/range-data
 | `chartId` | path | `string` | Yes | Chart identifier |
 | `rangeStart` | query | `datetime` (ISO 8601) | No | Start of time range |
 | `rangeEnd` | query | `datetime` (ISO 8601) | No | End of time range |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef/range-data?rangeStart=2026-04-03T08:00:00Z&rangeEnd=2026-04-03T10:00:00Z&api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/charts/3fa85f64-5717-4562-b3fc-2c963f66afa6/charts/b2c74a11-1234-4abc-9def-567890abcdef/range-data?rangeStart=2026-04-03T08:00:00Z&rangeEnd=2026-04-03T10:00:00Z" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -158,12 +161,13 @@ GET /apm/dashboards/{gridSecondaryId}/dashboards/{dashboardSecondaryId}
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `dashboardSecondaryId` | path | `string` (UUID) | Yes | Dashboard identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 ### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/dashboards/3fa85f64-5717-4562-b3fc-2c963f66afa6/dashboards/c3d85b22-2345-4bcd-aeef-678901bcdef0?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/dashboards/3fa85f64-5717-4562-b3fc-2c963f66afa6/dashboards/c3d85b22-2345-4bcd-aeef-678901bcdef0" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 

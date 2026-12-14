@@ -38,14 +38,16 @@ The same page lists your tokens with their scopes and when each was last used. *
 Send the token as a Bearer token in the `Authorization` header:
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/{gridSecondaryId}/health?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/{gridSecondaryId}/health" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
 A request with a body sends the same header. This trace query needs `read`:
 
 ```bash
-curl -X POST "https://web.deepcube.ai/apm/traces/{gridSecondaryId}?api-version=2.0" \
+curl -X POST "https://web.deepcube.ai/apm/traces/{gridSecondaryId}" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{ "rangeStart": "2026-04-02T00:00:00Z", "rangeEnd": "2026-04-03T00:00:00Z" }'

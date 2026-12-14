@@ -28,7 +28,7 @@ POST /assistant/chat/{instanceSecondaryId}
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `instanceSecondaryId` | path | `string` (UUID) | Yes | AI Assistant instance identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Request Body
 
@@ -40,7 +40,8 @@ POST /assistant/chat/{instanceSecondaryId}
 #### Example Request
 
 ```bash
-curl -X POST "https://web.deepcube.ai/assistant/chat/a1b2c3d4-e5f6-7890-abcd-ef1234567890?api-version=2.0" \
+curl -X POST "https://web.deepcube.ai/assistant/chat/a1b2c3d4-e5f6-7890-abcd-ef1234567890" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -93,7 +94,7 @@ POST /assistant/speech/{instanceSecondaryId}/synthesize
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `instanceSecondaryId` | path | `string` (UUID) | Yes | AI Assistant instance identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Request Body
 
@@ -106,7 +107,8 @@ POST /assistant/speech/{instanceSecondaryId}/synthesize
 #### Example Request
 
 ```bash
-curl -X POST "https://web.deepcube.ai/assistant/speech/a1b2c3d4-e5f6-7890-abcd-ef1234567890/synthesize?api-version=2.0" \
+curl -X POST "https://web.deepcube.ai/assistant/speech/a1b2c3d4-e5f6-7890-abcd-ef1234567890/synthesize" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
@@ -139,7 +141,7 @@ POST /assistant/speech/{instanceSecondaryId}/recognize
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `instanceSecondaryId` | path | `string` (UUID) | Yes | AI Assistant instance identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Request Body
 
@@ -155,7 +157,8 @@ Multipart form data with an audio file.
 #### Example Request
 
 ```bash
-curl -X POST "https://web.deepcube.ai/assistant/speech/a1b2c3d4-e5f6-7890-abcd-ef1234567890/recognize?api-version=2.0" \
+curl -X POST "https://web.deepcube.ai/assistant/speech/a1b2c3d4-e5f6-7890-abcd-ef1234567890/recognize" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -F "audio=@recording.wav"
 ```
@@ -186,12 +189,13 @@ GET /assistant/usage/energy
 
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/assistant/usage/energy?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/assistant/usage/energy" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -222,12 +226,13 @@ GET /assistant/usage/{gridSecondaryId}/status
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/assistant/usage/3fa85f64-5717-4562-b3fc-2c963f66afa6/status?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/assistant/usage/3fa85f64-5717-4562-b3fc-2c963f66afa6/status" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -260,12 +265,13 @@ GET /assistant/usage/{gridSecondaryId}/summary
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
 | `from` | query | `datetime` (ISO 8601) | Yes | Start date for the summary |
 | `to` | query | `datetime` (ISO 8601) | Yes | End date for the summary |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/assistant/usage/3fa85f64-5717-4562-b3fc-2c963f66afa6/summary?from=2026-03-01T00:00:00Z&to=2026-04-01T00:00:00Z&api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/assistant/usage/3fa85f64-5717-4562-b3fc-2c963f66afa6/summary?from=2026-03-01T00:00:00Z&to=2026-04-01T00:00:00Z" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -301,12 +307,13 @@ GET /assistant/usage/me
 
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/assistant/usage/me?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/assistant/usage/me" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -350,12 +357,13 @@ GET /assistant/limits/{gridSecondaryId}
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Example Request
 
 ```bash
-curl -X GET "https://web.deepcube.ai/assistant/limits/3fa85f64-5717-4562-b3fc-2c963f66afa6?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/assistant/limits/3fa85f64-5717-4562-b3fc-2c963f66afa6" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```
 
@@ -391,7 +399,7 @@ PUT /assistant/limits/{gridSecondaryId}
 | Name | In | Type | Required | Description |
 |------|-----|------|----------|-------------|
 | `gridSecondaryId` | path | `string` (UUID) | Yes | Grid identifier |
-| `api-version` | query | `string` | Yes | API version - `2.0` |
+| `X-Api-Version` | header | `string` | Yes | API version - `2.0` |
 
 #### Request Body
 
@@ -404,7 +412,8 @@ PUT /assistant/limits/{gridSecondaryId}
 #### Example Request
 
 ```bash
-curl -X PUT "https://web.deepcube.ai/assistant/limits/3fa85f64-5717-4562-b3fc-2c963f66afa6?api-version=2.0" \
+curl -X PUT "https://web.deepcube.ai/assistant/limits/3fa85f64-5717-4562-b3fc-2c963f66afa6" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{

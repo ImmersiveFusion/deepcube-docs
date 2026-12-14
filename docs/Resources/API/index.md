@@ -14,19 +14,11 @@ https://web.deepcube.ai
 
 ## API Versioning
 
-The current API version is **2.0**. You must specify the version on every request using one of these methods:
+The current API version is **2.0**. Send it in the `X-Api-Version` header on every request:
 
-=== "Query Parameter"
-
-    ```
-    GET /apm/traces/{gridSecondaryId}/filters?api-version=2.0
-    ```
-
-=== "Header"
-
-    ```
-    X-Api-Version: 2.0
-    ```
+```
+X-Api-Version: 2.0
+```
 
 !!! warning "Version Required"
     Requests without a version specifier will be rejected with `400 Bad Request`.
@@ -44,7 +36,7 @@ These parameters appear across multiple endpoints:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `gridSecondaryId` | `string` (UUID) | Identifies the Grid containing your telemetry data |
-| `api-version` | `string` | API version - currently `2.0` |
+| `X-Api-Version` | `string` (header) | API version - currently `2.0` |
 | `rangeStart` | `datetime` (ISO 8601) | Start of the time window for queries |
 | `rangeEnd` | `datetime` (ISO 8601) | End of the time window for queries |
 
@@ -103,6 +95,7 @@ Content-Type: application/problem+json
 3. Make your first request:
 
 ```bash
-curl -X GET "https://web.deepcube.ai/apm/diagnostics/{gridSecondaryId}/health?api-version=2.0" \
+curl -X GET "https://web.deepcube.ai/apm/diagnostics/{gridSecondaryId}/health" \
+  -H "X-Api-Version: 2.0" \
   -H "Authorization: Bearer YOUR_PERSONAL_ACCESS_TOKEN"
 ```

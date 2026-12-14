@@ -90,7 +90,7 @@ At the top: the trace ID with a copy button, then four figures.
 | Figure | What it shows |
 |--------|---------------|
 | **Duration** | The trace's total duration. |
-| **Status** | The own stage of the span the panel was opened from (from the list, the root span). It can differ from the list's rolled-up **Stage**. An error icon shows when that stage is **Failed** or a span recorded an exception. |
+| **Status** | The own stage of the span the panel was opened from (from the list, the root span). It can differ from the list's rolled-up **Stage**. An error icon shows when that stage is **Failed**. |
 | **Spans** | How many spans the panel read. |
 | **Services** | How many services the trace touched. |
 
@@ -154,6 +154,16 @@ The span panel has no page of its own: it has no **Open as page** button.
 The trace panel's header has a **Rule this out** button. Its menu offers to rule a service out in an investigation: the trace's root service when you opened the trace from the list, or the log line's service when you opened it from a log's **Open trace**. The ruling is saved with that investigation. See [Investigations](Investigations.md) for how rulings work.
 
 The same menu has **Hide in this view**, which removes this trace from the list without saving anything: only the page's link carries it. Hidden traces are listed under the query bar as "Hidden in this view, not saved"; select one to show it again. If you can only read the grid, the menu offers **Hide in this view** alone.
+
+## The search time limit
+
+A search on **Traces** that cannot finish within 20 seconds stops, and the page says "The search took longer than 20 seconds. Choose a shorter time range or add filters, then try again."
+
+The same search will run out of time again. Narrow it before you retry:
+
+- Choose a shorter time range
+- Pick a service in the [facet column](#pick-values-in-the-facet-column)
+- Turn on [**Errors only**](#narrow-the-list-with-facets-a-query-and-errors-only)
 
 ## The request limit
 

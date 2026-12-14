@@ -2,7 +2,7 @@
 
 {!template/subscription-required.mdp!}
 
-Common issues and resolutions for DeepCube Web at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }.
+Common issues and resolutions for DeepCube Web at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }.
 
 ## Quick Reference
 
@@ -25,7 +25,7 @@ Common issues and resolutions for DeepCube Web at [portal.deepcube.ai](https://p
 | "Invalid credentials" error | Incorrect email or password | Reset your password from the login page. If using Entra ID, verify your directory credentials with your IT administrator. |
 | Login page does not load | Browser cache or extension conflict | Clear browser cache and cookies, then retry. Disable ad blockers or privacy extensions temporarily. |
 | GitHub login fails | GitHub account not linked | Ensure your GitHub email matches your DeepCube account email. If you registered with a different method, link GitHub from your account settings. |
-| Redirected back to login after authenticating | Session cookie blocked | Ensure third-party cookies are allowed for `portal.deepcube.ai`. Check that your browser is not in a restrictive privacy mode. |
+| Redirected back to login after authenticating | Session cookie blocked | Ensure cookies are allowed for `web.deepcube.ai` and for `id.deepcube.ai`, where you sign in. Check that your browser is not in a restrictive privacy mode. |
 | "Account not found" after Entra ID login | Tenant not provisioned | Your organization may not have an active DeepCube subscription. Contact your account administrator or [support](https://immersivefusion.com/support). |
 
 !!! tip "Entra ID users"
@@ -38,7 +38,7 @@ Common issues and resolutions for DeepCube Web at [portal.deepcube.ai](https://p
 | Symptom | Cause | Resolution |
 |---------|-------|------------|
 | No traces visible after deploying instrumentation | API key misconfigured | Verify the API key in your instrumentation matches an active key for the target grid. See [API Key setup](../../../Getting-Started/Api-Key/index.md). |
-| Traces were visible but stopped appearing | API key expired or rotated | Check the API key status in the portal. Generate a new key if the current one was revoked. |
+| Traces were visible but stopped appearing | API key expired or deleted | In DeepCube Web, open **Settings**, then **Grids**, and choose **Instrument** on the grid. If the key has expired, choose **Rotate key**. If it was deleted, choose **Generate key** and update your applications. See [API Key setup](../../../Getting-Started/Api-Key/index.md). |
 | Traces appear in one grid but not another | Instrumentation pointing to wrong grid | Confirm the grid ID in your exporter configuration matches the grid you are viewing. |
 | Partial traces - some spans missing | Sampling or network issues | Check your sampling configuration. Ensure all services can reach the DeepCube ingestion endpoint. |
 | Traces appear with significant delay | Ingestion backlog | During high-volume periods, traces may take a few minutes to become searchable. If delays persist beyond 10 minutes, check your network connectivity. |
@@ -74,7 +74,7 @@ graph TD
 
 | Symptom | Cause | Resolution |
 |---------|-------|------------|
-| 401 Unauthorized response | Invalid or expired API key | Verify the key exists and is active in the portal under Grid Settings > API Keys. |
+| 401 Unauthorized response | Invalid or expired API key | In DeepCube Web, open **Settings**, then **Grids**, and choose **Instrument** on the grid to check the key. See [API Key setup](../../../Getting-Started/Api-Key/index.md). |
 | 403 Forbidden response | Key does not have access to the target grid | Ensure the API key is scoped to the correct grid. Create a new key if the scope is wrong. |
 | Key works in one environment but not another | Different keys per environment | Each environment (dev, staging, production) typically uses its own grid and API key. Verify you are using the correct key for each environment. |
 | "Rate limited" response (429) | Too many requests in a short period | Implement backoff and retry logic in your exporter. Check your subscription tier for rate limits. |

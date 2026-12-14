@@ -55,7 +55,7 @@ The first time you sign in, a short Quick Start wizard walks you through three s
 | Step | What happens |
 |------|--------------|
 | **1. Account** | Name your tenant (the label for your subscription, environment, and grid). One field; the rest is filled in for you. |
-| **2. Subscription** | Choose a plan. Pick a Grid tier, optionally add Tessa and support add-ons, all in one cart. Some higher tiers show **Coming soon** while capacity is brought online; the tiers you can pick today are the ones ready to serve you. Start on an available tier now and upgrade when the higher tiers open. |
+| **2. Subscription** | Choose a plan. Pick a Grid tier, optionally add Tessa and support add-ons, all in one cart. Some higher tiers are sold by inquiry: their cards say **By inquiry**, with **Talk to us**. |
 | **3. Final checks** | Choose where your data is stored and accept the terms. If anything in your cart costs money, add a card; with Start alone, the wizard says no card is needed. Metered items are billed on what you use at the end of the cycle, not charged up front. |
 
 When the wizard finishes it provisions your subscription, environment, and grid, and drops you on the product hub.

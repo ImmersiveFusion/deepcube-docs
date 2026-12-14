@@ -8,11 +8,9 @@ API keys authenticate your application's telemetry data with DeepCube. Each grid
 
 ## Getting Your API Key
 
-1. Log in at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }, then go to **Administration → Grids**
-2. Click the **Instrument** button (:material-cog:) on your grid
-3. Copy your API key from the wizard
-
-![Grids](img/grids.png)
+1. Sign in at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }, open **Settings**, then **Grids**
+2. Choose **Instrument** on your grid
+3. Copy your API key from the **API key** step. If the grid has no key yet, choose **Generate key** first
 
 ## API Key Properties
 
@@ -24,8 +22,8 @@ API keys authenticate your application's telemetry data with DeepCube. Each grid
 | **Endpoint** | `https://otlp.deepcube.ai:443` |
 | **Protocol** | gRPC only. OTLP over HTTP is not accepted |
 
-!!! warning "One API Key Per Application"
-    Each application grid must have its own unique API key. Using the same key for multiple applications will mix telemetry data together, making it difficult to analyze.
+!!! warning "One Grid Per Application"
+    Each grid has its own API key, and everything sent with that key lands in that grid. Give each application its own grid: sending several applications with one key mixes their telemetry together, making it difficult to analyze.
 
 ## Using Your API Key
 
@@ -46,20 +44,24 @@ See [Instrument Your Application](../../Instrument/index.md) for language-specif
 | Practice | Description |
 |----------|-------------|
 | **Don't commit to source control** | Use environment variables or secrets management |
-| **Rotate periodically** | Generate new keys if compromised |
+| **Delete a leaked key** | See [Rotating and Deleting API Keys](#rotating-and-deleting-api-keys) |
 | **Use separate keys per environment** | Different keys for dev, staging, production |
 
-## Regenerating API Keys
+## Rotating and Deleting API Keys
 
-If an API key is compromised:
+Both actions are on the grid's **Instrument** page, in the **API key** step.
 
-1. Go to your grid settings
-2. Click **Regenerate API Key**
-3. Update your application configuration
-4. Deploy the change
+| Action | What happens | Use it when |
+|--------|--------------|-------------|
+| **Rotate key** | The key stays the same, and apps using it keep sending | The key has expired. Rotating it lets the grid accept telemetry from it again |
+| **Delete key** | Apps using the key stop sending telemetry to this grid. To send again, generate a new key and update them. Only a grid owner can delete a key | The key may have leaked |
 
-!!! note "Key Rotation"
-    After regenerating, the old key is immediately invalidated. Update your applications promptly to avoid data loss.
+If a key may have leaked:
+
+1. Choose **Delete key**, and confirm
+2. Choose **Generate key** to create a new one
+3. Update your application configuration with the new key
+4. Deploy the change promptly: until you do, the grid accepts no telemetry from those applications
 
 ## Next Steps
 

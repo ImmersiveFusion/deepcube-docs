@@ -8,7 +8,7 @@ tags: [reference, mcp, integration, retired]
 # MCP Server (retired)
 
 !!! warning "Retired"
-    The DeepCube MCP Server is retired. It no longer works with the current DeepCube platform, so it cannot sign in or return your telemetry. Do not install it for new work.
+    The DeepCube MCP Server is retired. It no longer works with the current DeepCube platform, so it cannot connect or return your telemetry. Do not install it for new work.
 
 The [DeepCube MCP Server](https://github.com/ImmersiveFusion/deepcube-mcp-server){ target="_blank" } was an open-source [Model Context Protocol](https://modelcontextprotocol.io){ target="_blank" } server that let an AI agent, such as GitHub Copilot in VS Code, query a grid's traces, logs and diagnostics.
 

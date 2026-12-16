@@ -28,6 +28,24 @@ This page documents the slash commands Tessa accepts, the three-layer memory mod
 | `/session restore <N>` | Restore a previous session |
 | `quit` / `exit` | Exit the assistant |
 
+### Investigation commands
+
+These work in the chat, in a grid. For the steps, see [Work in an investigation](../How-to/work-in-an-investigation.md).
+
+| Command | Effect |
+|---------|--------|
+| `/investigations` | List the grid's investigations, numbered, up to 30 |
+| `/investigations use <n>` | Open number `<n>`. List the investigations first, and again after creating one, because the numbers move |
+| `/investigations new <name>` | Create an investigation and open it |
+| `/investigations clear` | Leave the open investigation |
+| `/rulings` | List the open investigation's rulings: the node, the ruling, who made it and when |
+| `/rulings ruled_out` | List only the nodes ruled out |
+| `/rulings confirmed_cause` | List only the confirmed causes |
+| `/rule-out [node] [why]` | Rule a node out. Uses the node you last stood on if you name none |
+| `/confirm-cause [node] <why>` | Confirm a node as the cause. The reason is required, up to 1,000 characters |
+
+`/rule-out` and `/confirm-cause` show the same card as the panel, and record nothing until you choose **Allow**. Name a node by its full id, for example `service:orders`.
+
 ## Memory
 
 Tessa's memory persists across sessions in three layers.

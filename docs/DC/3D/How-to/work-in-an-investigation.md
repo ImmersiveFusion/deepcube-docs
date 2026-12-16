@@ -28,11 +28,13 @@ The investigation panel opens. On a node, it shows the node's name and the rulin
 ## Rule on a node
 
 1. **Click the node** to go to it. The panel moves there with you.
-2. **Write what you saw** in **Why**. You can leave it empty to rule a node out, but not to confirm a cause. While the cursor is in **Why**, clicking another node does not move the panel.
+2. **Write what you saw** in **Why**. You can leave it empty to rule a node out, but not to confirm a cause. Finish before you click another node: your text is cleared when the panel moves.
 3. **Choose Rule out… or Confirm as cause….** A card shows the node, the investigation and your reason.
 4. **Choose Allow** to record the ruling under your name, or **Deny** to record nothing.
 
-**Verification:** after **Allow**, the panel closes, the chat says what you ruled, and the nameplate of a node you ruled out starts with **Ruled out**. The marks belong to the open investigation, so they change when you open another and go when you leave.
+**Verification:** after **Allow**, the panel shrinks to the small one, the chat says what you ruled, and the nameplate of a node you ruled out starts with **Ruled out**. The marks belong to the open investigation, so they change when you open another and go when you leave.
+
+A ruling covers the investigation's time range. If the investigation has none, it covers the last 15 minutes.
 
 To take a ruling back or correct it, use [DeepCube Web](../../Web/Guides/Investigations.md#withdraw-reinstate-or-correct-a-rule-out).
 
@@ -60,7 +62,6 @@ When you walk away from a node, the panel shrinks to the small one until you rea
 | **Allow** does not respond at first | It stays off for one second after the card appears | Wait a second, then choose it. |
 | The card closed by itself | It waits two minutes for an answer | Nothing was recorded. Choose the ruling again. |
 | The chat says you do not have permission to rule | Your role on the grid does not let you make rulings | See [Who can rule things out](../../Web/Guides/Investigations.md#who-can-rule-things-out). |
-| The chat says the investigation needs a time range first | The investigation has no time range | Set one in DeepCube Web, then rule again. |
 | The chat says the ruling could not be recorded just now | DeepCube could not tell whether it was saved | Type `/rulings`. Rule again only if it is not listed. |
 | You entered the grid but were not taken back to your platform | You walked off first, or the platform is no longer on the grid | If the node is still there, click it to go to it. |
 | A colleague's ruling is not marked yet | Rulings made by others can take about a minute to appear | Wait, or type `/rulings` to read them now. |

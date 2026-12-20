@@ -384,6 +384,13 @@ h5 {
   transition: left 0.5s ease;
 }
 
+/* Material paints the hover and focus background with the accent (bright cyan),
+   which left cyan text on cyan. Keep the dark surface under the label instead. */
+[data-md-color-scheme="slate"] .md-button:hover,
+[data-md-color-scheme="slate"] .md-button:focus {
+  background-color: var(--if-surface);
+}
+
 [data-md-color-scheme="slate"] .md-button:hover {
   border-color: var(--if-brand);
   box-shadow: var(--glow-primary);

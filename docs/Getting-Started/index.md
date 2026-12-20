@@ -11,17 +11,17 @@ This guide takes you from first look to your own telemetry rendered in the Grid:
 !!! tip "Meet Tessa"
     Tessa is your AI Assistant inside DeepCube. Once your data is flowing, you can ask her about your system in plain language and she answers from what is actually in your telemetry. Tessa is in ALPHA.
 
-## Try it before you sign up
+## Try it before you subscribe
 
-You can explore DeepCube with demo data before creating an account. Demo grids carry sample telemetry from simulated services, so you can move through a real system in DeepCube without instrumenting anything of your own.
+You can explore DeepCube with demo data before you subscribe, with a free account. Demo grids carry sample telemetry from simulated services, so you can move through a real system in DeepCube without instrumenting anything of your own.
 
-The fastest way in is **Shoebox**, a demo grid you drive yourself at [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" }: generate traffic, inject failures, and watch the telemetry appear live. See [Sandbox](Sandbox/index.md) for the full walkthrough.
+The fastest way in is a **demo grid**: pick one in the grid picker and walk a live system. To break something yourself, use **Shoebox** at [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" }: draw a small system, mark a call as broken, and watch the failure appear. See [Demo Grids](Sandbox/index.md) for the full walkthrough.
 
 To see it, you need the DeepCube client. We recommend **DeepCube**, where the demo grid renders as a space you move through:
 
 [Download DeepCube :material-download:](../DC/3D/Guides/Installation/index.md){ .md-button .md-button--primary }
 
-The same demo grids are also viewable in [DeepCube Web](../DC/Web/index.md) from the browser. For the full sandbox walkthrough, including the built-in Demo grid, see [Sandbox](Sandbox/index.md). No subscription is needed to explore any demo grid, and in DeepCube you can also try light AI usage on them.
+The same demo grids are also viewable in [DeepCube Web](../DC/Web/index.md) from the browser. For both ways to explore, see [Demo Grids](Sandbox/index.md). No subscription is needed to explore any demo grid, and in DeepCube you can also try light AI usage on them.
 
 When you are ready to bring in your **own** telemetry, subscribe and provision a grid below.
 

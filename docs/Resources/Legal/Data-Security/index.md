@@ -1,18 +1,19 @@
 # Data Security
 
-Immersive Fusion is committed to protecting your data. This document outlines our security practices, certifications, and how we handle your telemetry and account data.
+Immersive Fusion is committed to protecting your data. This page describes our security practices and how we handle your telemetry and account data.
 
 ## Security Architecture
 
 ### Infrastructure Security
 
-DeepCube is hosted on enterprise-grade cloud infrastructure with:
+DeepCube runs on Microsoft Azure in the United States, and customer telemetry is processed on our own servers in the United States.
+
+Its infrastructure has:
 
 - **Multi-region capable** - additional regions can be provisioned for redundancy
   or data residency, subject to service availability and capacity
 - **Network isolation** using virtual private clouds
 - **DDoS protection** at the network edge
-- **Web Application Firewall (WAF)** for application-layer protection
 
 ### Data Encryption
 
@@ -20,12 +21,11 @@ DeepCube is hosted on enterprise-grade cloud infrastructure with:
 |------------|-------------------|
 | In transit | TLS 1.2+ (HTTPS) |
 | At rest | AES-256 |
-| Backups | AES-256 with separate key management |
+| Backups | AES-256 |
 
 ### Access Controls
 
 - **Role-based access control (RBAC)** for all platform features
-- **Multi-factor authentication (MFA)** available for all accounts
 - **Single Sign-On (SSO)** integration for Enterprise plans
 - **API key management** with scoped permissions
 
@@ -59,7 +59,7 @@ requirements.
 We process telemetry data to:
 
 - Provide visualization and analysis features
-- Generate alerts and insights
+- Generate insights
 - Improve service performance
 - Support AI-assisted diagnostics (opt-in)
 
@@ -71,30 +71,21 @@ We do **not**:
 
 ## Compliance
 
-### Security Certifications
+### Audits and privacy
 
-Immersive Fusion maintains the following certifications and compliance:
+We do not have a SOC 2 report or any other independent audit report.
 
-| Standard | Status |
-|----------|--------|
-| SOC 2 Type II | In progress |
-| GDPR | Compliant |
-| CCPA | Compliant |
+How we handle personal data, and the rights you can use, are in our [Privacy Policy](https://immersivefusion.com/legal/privacy-policy). Our [Data Processing Agreement](https://immersivefusion.com/legal/data-processing-agreement) covers personal data in your telemetry.
 
 ### Audit and Logging
 
-- **Access logs** - All data access is logged
 - **Change tracking** - Configuration changes are recorded
-- **Retention** - Audit logs retained for 1 year minimum
 
 ## Operational Security
 
 ### Employee Access
 
-- Background checks for all employees with data access
 - Principle of least privilege for system access
-- Regular access reviews and revocation
-- Security awareness training
 
 ### Incident Response
 
@@ -109,7 +100,6 @@ Our incident response process includes:
 ### Vulnerability Management
 
 - Regular security assessments
-- Automated vulnerability scanning
 - Responsible disclosure program
 - Timely patching of dependencies
 
@@ -146,7 +136,7 @@ We appreciate responsible disclosure and will acknowledge your report within 48 
 
 ### Security Documentation
 
-For additional security documentation (SOC 2 reports, security questionnaires), Enterprise customers can contact their account representative.
+For security questions or a questionnaire, email [security@immersivefusion.com](mailto:security@immersivefusion.com).
 
 ## Contact
 

@@ -10,7 +10,7 @@ The DeepCube HTTP API: authentication, traces, logs, diagnostics, charts, and th
 
 ## :material-puzzle: Integrations
 
-Connect DeepCube to other tools, including the Model Context Protocol (MCP) server.
+The Model Context Protocol (MCP) server that connected AI agents to DeepCube is retired. Its page says what to use instead.
 
 [Explore Integrations :material-arrow-right:](Integrations/MCP/index.md){ .md-button }
 

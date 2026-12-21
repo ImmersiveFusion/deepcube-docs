@@ -14,7 +14,6 @@ Its infrastructure has:
   or data residency, subject to service availability and capacity
 - **Network isolation** using virtual private clouds
 - **DDoS protection** at the network edge
-- **Web Application Firewall (WAF)** for application-layer protection
 
 ### Data Encryption
 
@@ -22,12 +21,11 @@ Its infrastructure has:
 |------------|-------------------|
 | In transit | TLS 1.2+ (HTTPS) |
 | At rest | AES-256 |
-| Backups | AES-256 with separate key management |
+| Backups | AES-256 |
 
 ### Access Controls
 
 - **Role-based access control (RBAC)** for all platform features
-- **Multi-factor authentication (MFA)** available for all accounts
 - **Single Sign-On (SSO)** integration for Enterprise plans
 - **API key management** with scoped permissions
 
@@ -87,10 +85,7 @@ How we handle personal data, and the rights you can use, are in our [Privacy Pol
 
 ### Employee Access
 
-- Background checks for all employees with data access
 - Principle of least privilege for system access
-- Regular access reviews and revocation
-- Security awareness training
 
 ### Incident Response
 
@@ -105,7 +100,6 @@ Our incident response process includes:
 ### Vulnerability Management
 
 - Regular security assessments
-- Automated vulnerability scanning
 - Responsible disclosure program
 - Timely patching of dependencies
 

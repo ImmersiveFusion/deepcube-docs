@@ -19,7 +19,7 @@ The following documents are hosted on our main website and constitute the bindin
 
 | Resource | Description |
 |----------|-------------|
-| [Data Security](Data-Security/index.md) | Security practices, certifications, and data handling |
+| [Data Security](Data-Security/index.md) | Security practices and data handling |
 
 ## Questions?
 

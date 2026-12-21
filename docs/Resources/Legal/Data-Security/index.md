@@ -1,12 +1,14 @@
 # Data Security
 
-Immersive Fusion is committed to protecting your data. This document outlines our security practices, certifications, and how we handle your telemetry and account data.
+Immersive Fusion is committed to protecting your data. This page describes our security practices and how we handle your telemetry and account data.
 
 ## Security Architecture
 
 ### Infrastructure Security
 
-DeepCube is hosted on enterprise-grade cloud infrastructure with:
+DeepCube runs on Microsoft Azure in the United States, and customer telemetry is processed on our own servers in the United States.
+
+Its infrastructure has:
 
 - **Multi-region capable** - additional regions can be provisioned for redundancy
   or data residency, subject to service availability and capacity
@@ -59,7 +61,7 @@ requirements.
 We process telemetry data to:
 
 - Provide visualization and analysis features
-- Generate alerts and insights
+- Generate insights
 - Improve service performance
 - Support AI-assisted diagnostics (opt-in)
 
@@ -71,21 +73,15 @@ We do **not**:
 
 ## Compliance
 
-### Security Certifications
+### Audits and privacy
 
-Immersive Fusion maintains the following certifications and compliance:
+We do not have a SOC 2 report or any other independent audit report.
 
-| Standard | Status |
-|----------|--------|
-| SOC 2 Type II | In progress |
-| GDPR | Compliant |
-| CCPA | Compliant |
+How we handle personal data, and the rights you can use, are in our [Privacy Policy](https://immersivefusion.com/legal/privacy-policy). Our [Data Processing Agreement](https://immersivefusion.com/legal/data-processing-agreement) covers personal data in your telemetry.
 
 ### Audit and Logging
 
-- **Access logs** - All data access is logged
 - **Change tracking** - Configuration changes are recorded
-- **Retention** - Audit logs retained for 1 year minimum
 
 ## Operational Security
 
@@ -146,7 +142,7 @@ We appreciate responsible disclosure and will acknowledge your report within 48 
 
 ### Security Documentation
 
-For additional security documentation (SOC 2 reports, security questionnaires), Enterprise customers can contact their account representative.
+For security questions or a questionnaire, email [security@immersivefusion.com](mailto:security@immersivefusion.com).
 
 ## Contact
 

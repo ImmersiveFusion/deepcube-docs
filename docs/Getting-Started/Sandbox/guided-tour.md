@@ -1,23 +1,24 @@
+---
+diataxis: tutorial
+---
+
 # Guided Tour
 
-Walk through everything DeepCube can do - without touching a single line of code. This tour takes about 15 minutes and covers both the Demo Grid and Shoebox.
+This tutorial walks you through what DeepCube can do, without touching a single line of code. It takes about 15 minutes and covers both a demo grid and Shoebox.
 
 ---
 
-## Part 1 - Explore the Demo Grid
+## Part 1 - Explore a Demo Grid
 
-The Demo Grid is the fastest way to see DeepCube in action. It generates a realistic service topology with live telemetry data, all running locally on your machine.
+A demo grid is the fastest way to see DeepCube in action. It streams live telemetry from a realistic service topology, so there is nothing to run on your machine.
 
 ### Step 1: Launch DeepCube
 
 Open DeepCube. If you haven't installed it yet, see the [installation guide](../../DC/3D/Guides/Installation/index.md).
 
-!!! note "Version requirement"
-    The Demo Grid requires DeepCube **v1.10 or later**. Check your version in the app settings.
+### Step 2: Select a Demo Grid
 
-### Step 2: Select the Demo Grid
-
-In the **grid picker**, select **"Demo"**. Within a few seconds, demo services will begin appearing on the Grid.
+In the **grid picker**, select a demo grid. Within a few seconds, its services begin appearing on the Grid.
 
 ### Step 3: Look Around the Grid
 
@@ -49,7 +50,7 @@ Tessa is DeepCube's AI Assistant. Open the Tessa panel and try asking questions 
 - *"Are there any errors?"*
 - *"Which service has the most dependencies?"*
 
-Tessa works with demo data exactly the same way she works with production data - this is a great time to get familiar with what she can do.
+Tessa works with demo data the same way she works with production data, so this is a great time to get familiar with what she can do.
 
 ### Step 6: Enter the Diagnostics cube
 
@@ -62,66 +63,52 @@ Inside the Diagnostics cube:
 - **Error indicators** highlight where things went wrong (if any)
 
 !!! success "Checkpoint"
-    You've now seen the three core views of DeepCube: the Grid, the Graph, and the Diagnostics cube. Every feature you just used works identically with real production data.
+    You've now seen the three core views of DeepCube: the Grid, the Graph, and the Diagnostics cube. Every feature you just used works the same way with real production data.
 
 ---
 
-## Part 2 - Inject Chaos
+## Part 2 - Break Something on Purpose
 
-Now that you know how to navigate DeepCube, it's time to break things on purpose. Shoebox lets you inject failures into a live microservice environment and watch DeepCube detect and visualize them.
+Now that you know how to navigate DeepCube, it's time to break things on purpose. Shoebox turns a diagram of a system into real telemetry, and lets you mark any call in it as broken.
 
 ### Step 1: Open Shoebox
 
-Go to [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" } in your browser. A unique sandbox is created for you automatically - no signup required.
+Go to [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" } in your browser. No signup is required. The example **Fails one run in five** is already loaded: five workers, and only the third is broken.
 
-### Step 2: Generate Normal Traffic
+### Step 2: Fire a Few Requests
 
-Click the buttons to generate normal, healthy traffic. This creates baseline telemetry - requests flowing between services without errors.
+Press the play button (**Fire one request**) three times. Each run shows its span count, its failed count and its trace id. Runs 1 and 2 show `failed 0`; run 3 shows `failed 1`.
 
-Switch to DeepCube and watch the services come alive. You should see activity indicators and healthy request traces appearing.
+Switch to DeepCube and open the Shoebox grid from the grid picker, with the same free account. Your runs appear on the grid.
 
-### Step 3: Inject a Latency Spike
+### Step 3: Break a Call Yourself
 
-Back in Shoebox, trigger a **latency** scenario. This introduces artificial delays into service responses.
+!!! warning "Use made-up names"
+    The hosted Shoebox sends every visitor's runs to the same place. Use made-up service names, never real ones.
 
-In DeepCube, look for:
+Back in Shoebox, replace the whole diagram in the editor with these two lines. They draw an Orders API that calls a database, and break that call, with a reason:
 
-- **Slower response times** on affected services
-- **Trace waterfalls** that show elongated spans
-- **Dependency chains** where the delay ripples downstream
+```
+flowchart LR
+  api[Orders API] -->|broken: wrong table| db[(SQL Server)]
+```
 
-### Step 4: Inject Errors
+Fire one request. Every run through that call now fails, and Shoebox records the reason you wrote with the failure.
 
-Trigger an **error** scenario. This generates HTTP 500 responses and exception traces.
+In DeepCube, open the new trace in the Diagnostics cube: the failing span carries the error.
 
-In DeepCube, watch for:
+### Step 4: Ask Tessa What Happened
 
-- **Red indicators** appearing on affected services
-- **Error traces** in the Diagnostics cube with full stack information
-- **Health changes** reflected in service status
-
-### Step 5: Trigger a Cascading Failure
-
-This is where it gets interesting. Trigger a **cascading failure** and watch as a problem in one service propagates to its dependents.
-
-In DeepCube, you'll see:
-
-- **The failure origin** - the first service to fail
-- **The propagation path** - downstream services turning red as failures cascade
-- **The blast radius** - the full scope of affected services
-
-### Step 6: Ask Tessa What Happened
-
-With failures still active, open Tessa and ask:
+Open Tessa and ask:
 
 - *"What went wrong?"*
-- *"Which service caused the cascade?"*
+- *"Which service failed first?"*
 - *"What's the root cause?"*
 
-Tessa analyzes the telemetry in real time and can help you trace problems back to their source - exactly how you'd use her during a real incident.
+Tessa reads the telemetry and helps you trace the problem back to its source, the way you would use her during a real incident.
 
 !!! success "Checkpoint"
-    You've now seen DeepCube handle healthy traffic, latency spikes, errors, and cascading failures. Everything you just experienced works the same way with your own instrumented applications.
+    You've now seen DeepCube show a healthy run and a failing one, and found the cause. Everything you just did works the same way with your own instrumented applications.
 
 ---
 
@@ -131,14 +118,14 @@ You've covered the basics. Here are some ideas to go deeper before connecting yo
 
 ### Experiments to Try
 
-- [ ] **Compare views during a failure** - Toggle between Grid (++m++) and Graph (++n++) during a cascading failure to see which view reveals the problem fastest
-- [ ] **Race Tessa** - Inject a failure and try to find the root cause before Tessa does
-- [ ] **Latency hunting** - Inject a subtle latency spike and practice tracing it through span waterfalls in the Diagnostics cube
-- [ ] **Dependency mapping** - Use the service graph to map out all service dependencies, then predict what will happen when you fail a specific service
+- [ ] **Compare views during a failure** - Toggle between Grid (++m++) and Graph (++n++) while a call is broken to see which view reveals the problem fastest
+- [ ] **Race Tessa** - Break a call in Shoebox and try to find the root cause before Tessa does
+- [ ] **Break one instance** - Replace the diagram with `api[Orders API] -->|broken on #2| w[Worker x3]` under `flowchart LR`. `x3` gives the worker three replicas and only the second is broken: fire several runs and find which fail and why
+- [ ] **Dependency mapping** - Use the service graph to map out all service dependencies, then predict what will happen when you break a specific call
 
 ### Keep Going
 
-When you're ready to move beyond the sandbox:
+When you're ready to move beyond the demo grids:
 
 [Instrument Your Application :material-arrow-right:](../../Instrument/index.md){ .md-button .md-button--primary }
 [Explore DeepCube Features :material-cube-outline:](../../DC/3D/index.md){ .md-button }

@@ -37,7 +37,7 @@ For more detail, see the [API Keys reference](Api-Key/index.md).
 
 ## Step 2: Install Snowglobe
 
-[Snowglobe](https://github.com/ImmersiveFusion/snowglobe){ target="_blank" } is a single binary that simulates a realistic, multi-service application and sends its traces over OTLP. Install it with:
+[Snowglobe](https://github.com/ImmersiveFusion/snowglobe){ target="_blank" } is a single binary that simulates a realistic, multi-service application and sends its traces over OTLP. It already runs on the public [demo grids](Sandbox/index.md), so you can see its output there without installing anything. Install it to send the same telemetry to your own grid:
 
 ```bash
 go install github.com/ImmersiveFusion/snowglobe/cmd/snowglobe@latest
@@ -90,6 +90,6 @@ In about five minutes you:
 
 ## Related
 
-- **To explore without installing anything:** open [Shoebox](Sandbox/index.md), a demo grid you drive from your browser at [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" } and view in DeepCube.
+- **To explore without installing anything:** open a [demo grid](Sandbox/index.md), or break a small system yourself in [Shoebox](https://shoebox.deepcube.ai){ target="_blank" } and view it in DeepCube.
 - **For lookup of API key properties and rotation:** see the [API Keys reference](Api-Key/index.md).
 - **For background on traces and spans:** see [Concepts](../Resources/Terms-and-Concepts/index.md).

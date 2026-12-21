@@ -1,41 +1,45 @@
-# Sandbox
+---
+diataxis: how-to
+---
 
-Explore DeepCube with demo data and no instrumentation of your own. Viewing a demo grid needs a **free account**: no subscription, no payment details, no sales call. The demo grids are always there, and they are not gated behind a conversation with anyone. Both sandbox experiences below are **demo grids**: they carry sample telemetry so you can move through a real system in DeepCube without sending any data of your own. You view a demo grid in the DeepCube client, and we recommend **DeepCube**, where a grid renders as a space you move through.
+# Demo Grids
+
+This page shows the two ways to explore DeepCube with demo data and no instrumentation of your own. Viewing a demo grid needs a **free account**: no subscription, no payment details, no sales call. The demo grids are always there, and they are not gated behind a conversation with anyone. A demo grid carries sample telemetry, so you can move through a real system in DeepCube without sending any data of your own. You view a demo grid in the DeepCube client, and we recommend **DeepCube**, where a grid renders as a space you move through.
 
 [Download DeepCube :material-download:](../../DC/3D/Guides/Installation/index.md){ .md-button .md-button--primary }
 
 The same demo grids are also viewable in [DeepCube Web](../../DC/Web/index.md) from the browser.
 
-## Two Demo Grids to Explore
+## Two Ways to Explore
 
-Both are demo grids; they differ in where the data comes from and whether you can drive failures.
-
-| Feature | Demo grid | Shoebox |
+| | Always-on demo grids | Shoebox |
 | --- | --- | --- |
-| **What is it?** | Built-in demo grid inside DeepCube | A demo grid you drive from the open-source web app at [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" } |
-| **Setup** | None, just select "Demo" in the grid picker | None, opens in your browser and creates a sandbox for you |
-| **Best for** | Learning the 3D interface, navigation, and Tessa | Testing failure scenarios, seeing how DeepCube handles chaos |
-| **Data source** | A prepared telemetry stream for a healthy service topology | Live OpenTelemetry data from a simulated microservice app you control |
-| **View it in** | DeepCube | DeepCube or DeepCube Web |
-| **Interactive failures** | No, shows a healthy demo topology | Yes, inject latency, errors, timeouts, cascading failures |
+| **What is it?** | Public demo grids, each fed around the clock by [Snowglobe](https://github.com/ImmersiveFusion/snowglobe){ target="_blank" }, our open-source telemetry generator | A small system you draw as a diagram and break yourself, in the open-source web app at [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" } |
+| **Setup** | None, just pick a demo grid in the grid picker | None, it opens in your browser with an example already loaded |
+| **Best for** | Learning the 3D interface, navigation, and Tessa | Breaking one call on purpose and seeing exactly what that looks like |
+| **Data source** | Live traces, logs and metrics from a simulated system, streaming all the time | One request at a time, fired through a diagram you control |
+| **View it in** | DeepCube or DeepCube Web | DeepCube or DeepCube Web |
+| **You can break things** | No, each grid tells a fixed story | Yes, mark any call as broken |
 
 !!! tip "Start here"
-    New to DeepCube? Start with the **Demo grid** to get comfortable with the interface, then move to **Shoebox** to see how DeepCube handles real-world problems. Follow the [Guided Tour](guided-tour.md) for a step-by-step walkthrough of both.
+    New to DeepCube? Start with a **demo grid** to get comfortable with the interface, then move to **Shoebox** to break something yourself. Follow the [Guided Tour](guided-tour.md) for a step-by-step walkthrough of both.
 
 ---
 
-## Demo Grid
+## Always-On Demo Grids
 
-The Demo grid is a built-in demo grid with a realistic service topology and telemetry, so you can explore the full 3D experience immediately. It appears in the grid picker in DeepCube.
+The public demo grids are seven always-on [Snowglobe](https://github.com/ImmersiveFusion/snowglobe){ target="_blank" } deployments. Each streams live telemetry from a simulated system and tells one story: a healthy baseline, an AI-native application, an incident, and more. [Where Snowglobe runs](https://github.com/ImmersiveFusion/snowglobe/blob/main/WHERE-SNOWGLOBE-RUNS.md){ target="_blank" } lists all seven. You do not need to install or run Snowglobe to see them. Run it yourself only when you want the same telemetry in your own grid (see [Send your first trace](../your-first-trace.md)).
 
 ### How to Use
 
 1. Launch **DeepCube**
 2. Open the **grid picker**
-3. Select **"Demo"**
-4. Demo services appear on the Grid, start exploring
+3. Select a demo grid
+4. Its services appear on the Grid: start exploring
 
 That's it. A free account is all you need, and no API keys or instrumentation of your own.
+
+To watch the demo grids without installing anything, see the live stream at [twitch.tv/deepcubelive](https://www.twitch.tv/deepcubelive){ target="_blank" }.
 
 ### What You Get
 
@@ -50,40 +54,37 @@ That's it. A free account is all you need, and no API keys or instrumentation of
 
 ## Shoebox
 
-[Shoebox](https://github.com/ImmersiveFusion/shoebox){ target="_blank" } is an open-source web application that lets you inject failures into a simulated microservice environment and watch DeepCube respond in real time.
-
-!!! note "Shoebox is being reworked"
-    This page describes the version currently deployed, which you drive by clicking
-    scenario buttons. The rework replaces that with a Mermaid diagram you paste in and
-    break by hand. This page changes when the new build ships, not before.
+[Shoebox](https://github.com/ImmersiveFusion/shoebox){ target="_blank" } is an open-source web app that turns a diagram of a system into real telemetry, in the standard OpenTelemetry format. You draw the services as a text diagram (Mermaid), mark a call as broken, and fire one request through it.
 
 ### How to Use It
 
-1. Go to [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" }
-2. A unique sandbox is created automatically for you
-3. Click buttons to generate traffic and inject chaos
-4. Open the grid in [DeepCube](../../DC/3D/index.md) to watch the telemetry appear live (or in [DeepCube Web](../../DC/Web/index.md) from the browser)
+!!! warning "Use made-up names"
+    The hosted Shoebox sends every visitor's runs to the same place. Use made-up service names, never real ones.
 
-### What You Can Simulate
+1. Go to [shoebox.deepcube.ai](https://shoebox.deepcube.ai){ target="_blank" }. The example **Fails one run in five** is already loaded: five workers, and only the third is broken.
+2. Press the play button (**Fire one request**) a few times. Each run shows its span count, its failed count and its trace id. Run 3 fails.
+3. Change the diagram in the editor and fire again. To break a call, add `broken` and a reason to its arrow. For example, this whole diagram is an Orders API whose call to its database always fails:
 
-| Scenario | Effect |
+    ```
+    flowchart LR
+      api[Orders API] -->|broken: wrong table| db[(SQL Server)]
+    ```
+
+4. With your free account, open the Shoebox grid from the grid picker in [DeepCube](../../DC/3D/index.md), or in [DeepCube Web](../../DC/Web/index.md), to see your runs.
+
+In DeepCube, you can also ask Tessa to build a scenario in Shoebox and break it for you.
+
+### What You Can Stage
+
+| In the diagram | What you see |
 | --- | --- |
-| **Normal traffic** | Healthy request patterns across services |
-| **High latency** | Slow response times that ripple through the system |
-| **Errors** | HTTP 500 responses and exception traces |
-| **Timeouts** | Connection and request timeouts |
-| **Cascading failures** | Failures that propagate from one service to its dependents |
+| **A plain call** | A healthy request between two services |
+| **A broken call** | That call fails on every run, with the reason you gave |
+| **A call broken on one instance** | Only that replica fails, so some runs pass and some fail |
+| **A queue nobody reads** | Something is published to a queue and nothing ever reads it |
+| **A new revision** | A redeploy: the same service with new instance names |
 
-### Your Sandbox Is Isolated
-
-Each session is completely independent:
-
-- **Unique instance** - Created automatically when you access the simulator
-- **Persistent** - Bookmark the URL to return to the same sandbox later
-- **Isolated** - Your chaos doesn't affect other users
-
-!!! info "Real-time only"
-    Shoebox generates real-time data. Historical data is not retained between sessions.
+The [Shoebox reference](https://github.com/ImmersiveFusion/shoebox/blob/main/docs/reference.md){ target="_blank" } has the full diagram syntax.
 
 ---
 

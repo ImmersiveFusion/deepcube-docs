@@ -29,7 +29,7 @@ The investigation panel opens. On a node, it shows the node's name and the rulin
 
 1. **Click the node** to go to it. The panel moves there with you.
 2. **Write what you saw** in **Why**. You can leave it empty to rule a node out, but not to confirm a cause. Finish before you click another node: your text is cleared when the panel moves.
-3. **Choose Rule out… or Confirm as cause….** A card shows the node, the investigation and your reason.
+3. **Choose Rule out… or Confirm as cause….** A card shows the node, the investigation and your reason, and says that **Allow** records the ruling under your name.
 4. **Choose Allow** to record the ruling under your name, or **Deny** to record nothing.
 
 **Verification:** after **Allow**, the panel shrinks to the small one, the chat says what you ruled, and the nameplate of a node you ruled out starts with **Ruled out**. The marks belong to the open investigation, so they change when you open another and go when you leave.
@@ -49,8 +49,8 @@ When you walk away from a node, the panel shrinks to the small one until you rea
 
 ## Pick up where you left off
 
-1. **Enter the grid again.** DeepCube takes you back to the platform you were on. If you had not left the investigation, it opens again too, with the panel on that node. Wait where you are until you are moved: if you walk off first, DeepCube leaves you where you are.
-2. **Ask Tessa** "What have we ruled out, and where was I?" to catch up.
+1. **Enter the grid again.** DeepCube takes you back to the platform you were on. If you had not left the investigation, it opens again too, with the panel on that node. Wait where you are until DeepCube moves you. If you walk off first, it leaves you where you are.
+2. **Ask Tessa** "What have we ruled out, and where was I?" to catch up. She knows which investigation you have open.
 3. **Ask Tessa** "Take me back" to return to the platform you were on before this one.
 
 ## Common problems

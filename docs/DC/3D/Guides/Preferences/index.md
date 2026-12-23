@@ -171,11 +171,11 @@ thing to try if the client struggles on a busy grid.
     Turn this on, do it again, and send the log. It is off by default because it
     checks the ground every frame.
 
-### Demo
+### Auxiliary
 
 | Setting | What it does | Default |
 |---------|--------------|---------|
-| Show demo screens on platforms | Shows the demo screens on platforms. | Off |
+| Show auxiliary screens on platforms | Shows the auxiliary screens on platforms. | Off |
 
 The screens are filled from `demo-screen-1.csv` to `demo-screen-3.csv` in the
 Demo folder of the app's data directory, and **the data in them is made up**.

@@ -6,6 +6,34 @@ description: Version history for DeepCube&trade;, newest first. Entries keep the
 
 ## Version History
 
+### 1.29.0 <small>December 22, 2026</small> { id="1.29.0" }
+
+**Introduction:**
+
+Everything since 1.27.2 is in this update (1.28.0 and 1.28.1 were not released). Investigations come with you into the grid: open one, rule on the services you visit, leave it, and pick it up again later. Tessa knows which investigation you have open.
+
+**New Features:**
+
+- **Investigations in DeepCube**: Click **Investigations**, or press `I`, to open an investigation from the grid, then rule services out or confirm the cause on the node where you stand. **Leave investigation** closes it without changing anything, and entering the grid again takes you back to your platform and the investigation you had open. See [Work in an investigation](How-to/work-in-an-investigation.md).
+- **Investigation Commands**: `/investigations` lists, opens (`use`), creates (`new`) and closes (`clear`) investigations, `/rulings` lists what has been ruled, and `/rule-out` and `/confirm-cause` rule from the chat. See [Investigation commands](Reference/assistant-commands.md#investigation-commands).
+
+**Improvements:**
+
+- **Tessa Knows Which Investigation Is Open**: Tessa is told whenever you open, switch or leave an investigation, so she no longer says none is open after you opened one from the chat.
+- **A Clearer Ruling Card**: The card always shows that the ruling is yours and that **Allow** records it under your name, however long your reason is.
+- **Auxiliary Screens**: In Preferences, **Advanced**, the switch for the screens on platforms is now **Show auxiliary screens on platforms**, in its own **Auxiliary** section. Your setting and your files are kept.
+
+**Bug Fixes:**
+
+- Fixed a ruling sometimes not being saved after **Allow**, and the same ruling being made twice.
+- Fixed dialogs, including Tessa's requests, being drawn under the chat window.
+- Fixed being pulled back to your last position when you had already walked away after entering a grid.
+- Security fixes.
+
+**Known Issues:**
+
+- The known issues listed for [1.27.0](#1.27.0) still apply, except that dialogs are no longer drawn under the chat window.
+
 ### 1.27.2 <small>December 6, 2026</small> { id="1.27.2" }
 
 **Introduction:**

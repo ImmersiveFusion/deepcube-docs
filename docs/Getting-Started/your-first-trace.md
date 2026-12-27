@@ -27,7 +27,7 @@ You are not instrumenting your own application yet. That comes next, and it is e
 
 Your API key authenticates your telemetry with DeepCube. Each grid has its own key.
 
-1. Sign in at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" } (the sign-in chooser). After you choose a method you land in the web app: `my.deepcube.ai` if you signed in with Email or GitHub, `azure.deepcube.ai` if you signed in with Microsoft. Go to **Administration → Grids**.
+1. Go to [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }. You sign in on our sign-in page, id.deepcube.ai. Go to **Administration → Grids**.
 2. Click the **Instrument** button on the grid you want to send traces to.
 3. Copy the API key from the wizard.
 

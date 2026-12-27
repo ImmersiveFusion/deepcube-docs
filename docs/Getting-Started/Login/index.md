@@ -48,7 +48,7 @@ Create a dedicated DeepCube account or sign in with a social provider.
 | Feature | Description |
 |---------|-------------|
 | **No IT dependency** | Set up without enterprise infrastructure |
-| **Quick start** | Create account in minutes |
+| **Quick start** | Create an account |
 | **Flexible** | Use personal or work email |
 
 ## Switching Login Methods
@@ -66,7 +66,7 @@ Both authentication methods include:
 - Encrypted connections (TLS 1.2+)
 - Session management
 - API key authentication for applications
-- Audit logging
+- Audit logging: we record which views and traces each user opens, and each ruling and proposal action
 
 ## Next Steps
 

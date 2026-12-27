@@ -268,7 +268,7 @@ const sdk = new NodeSDK({
 
 1. Run your instrumented application with `node -r ./tracing.js app.js`
 2. Send a few HTTP requests to generate traces
-3. Open [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" } and select your Grid
+3. Open [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" } and select your Grid
 4. Click **Enter** - you should see your service and traces within a few minutes
 
 !!! tip "Quick verification with console exporter"
@@ -293,7 +293,7 @@ const sdk = new NodeSDK({
 
 - **Check the protocol first.** It must be gRPC. Work through [Nothing arriving?](../index.md#nothing-arriving).
 - Verify that `tracing.js` is loaded **before** your application code. Use `node -r ./tracing.js` or `NODE_OPTIONS="--require ./tracing.js"`.
-- Verify the API key by copying a fresh one from [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" } under **Administration > Grids > Instrument**.
+- Verify the API key by copying a fresh one from [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" } under **Administration > Grids > Instrument**.
 - Check network connectivity: `curl -v https://otlp.deepcube.ai:443`.
 
 ### gRPC connection errors

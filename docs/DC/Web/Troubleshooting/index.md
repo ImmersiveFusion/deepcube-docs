@@ -29,7 +29,7 @@ Common issues and resolutions for DeepCube Web at [web.deepcube.ai](https://web.
 | "Account not found" after Entra ID login | Tenant not provisioned | Your organization may not have an active DeepCube subscription. Contact your account administrator or [support](https://immersivefusion.com/support). |
 
 !!! tip "Entra ID users"
-    If your organization enforces conditional access policies, ensure that `portal.deepcube.ai` is an allowed application in your Entra ID configuration.
+    If your organization uses Conditional Access, allow sign-in to DeepCube at id.deepcube.ai. Contact support for the app details.
 
 ---
 

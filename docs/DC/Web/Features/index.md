@@ -2,7 +2,7 @@
 
 {!template/subscription-required.mdp!}
 
-DeepCube Web provides browser-based access to your application telemetry at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }. The following features are available across all supported browsers.
+DeepCube Web provides browser-based access to your application telemetry at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }. The following features are available across all supported browsers.
 
 ## Observability
 

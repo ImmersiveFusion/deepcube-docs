@@ -16,7 +16,7 @@ With correlation:
 1. Alert fires for high error rate
 2. Click through to see exactly which traces had errors
 3. View the logs for those specific requests
-4. Understand root cause in minutes
+4. Find the root cause
 
 ## How Correlation Works
 

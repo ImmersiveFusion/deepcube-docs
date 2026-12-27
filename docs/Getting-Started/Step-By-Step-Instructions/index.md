@@ -63,7 +63,7 @@ Enter the World of Your Application® with mouse and keyboard. Your services sta
 
 ### DeepCube Web
 
-Access traces, metrics, logs, alerts, and account management from any browser. Go to [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }. You sign in on our sign-in page, id.deepcube.ai.
+Access traces, metrics, logs and account management from any browser. Go to [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }. You sign in on our sign-in page, id.deepcube.ai.
 
 [Sign in to DeepCube Web :material-web:](https://web.deepcube.ai){ .md-button .md-button--primary target="_blank" }
 [Web documentation :material-book-open:](../../DC/Web/index.md){ .md-button }

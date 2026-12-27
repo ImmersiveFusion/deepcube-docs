@@ -46,8 +46,7 @@ social:
 
     ---
 
-    Create an account, instrument your first app, and start observing
-    in minutes.
+    Create an account, instrument your first app, and start observing it.
 
     [:octicons-arrow-right-24: Get started](Getting-Started/index.md)
 

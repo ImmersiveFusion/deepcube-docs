@@ -176,7 +176,7 @@ Earn badges as you reach platform milestones - from creating your first grid to 
 
 DeepCube Web supports multiple sign-in methods:
 
-- **Entra ID** (Azure AD) - Enterprise single sign-on
+- **Entra ID** / Microsoft account sign-in
 - **GitHub** - Sign in with your GitHub account
 - **Local Account** - Email and password
 

@@ -26,7 +26,7 @@ Its infrastructure has:
 ### Access Controls
 
 - **Role-based access control (RBAC)** for all platform features
-- **Single Sign-On (SSO)** integration for Enterprise plans
+- **Sign in with a Microsoft account**, on every plan
 - **API key management** with scoped permissions
 
 ## Data Handling

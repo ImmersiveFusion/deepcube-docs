@@ -6,14 +6,14 @@ Correlation is the process of connecting related telemetry data across traces, m
 
 Without correlation, troubleshooting looks like this:
 
-1. Alert fires for high error rate
+1. Your alerting tool reports a high error rate
 2. Search logs for errors around that time
 3. Guess which requests might be related
 4. Manually piece together the story
 
 With correlation:
 
-1. Alert fires for high error rate
+1. Your alerting tool reports a high error rate
 2. Click through to see exactly which traces had errors
 3. View the logs for those specific requests
 4. Find the root cause

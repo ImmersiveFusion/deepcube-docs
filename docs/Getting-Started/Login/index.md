@@ -25,7 +25,6 @@ Use your existing Microsoft work or school account for single sign-on.
 | **Single Sign-On** | Use your existing Microsoft credentials |
 | **Centralized Management** | IT admins control access through Azure AD |
 | **MFA Support** | Leverage your organization's MFA policies |
-| **Compliance** | Meet enterprise security requirements |
 
 ### Supported Accounts
 

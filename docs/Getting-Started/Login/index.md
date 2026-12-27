@@ -12,20 +12,19 @@ DeepCube supports multiple authentication methods. Choose the option that best f
 | Method | Best For | Identity Providers |
 |--------|----------|-------------------|
 | **Microsoft Entra ID** | Organizations using Microsoft 365 or Azure | Work/school Microsoft accounts |
-| **Local & Social** | Individual developers, non-Microsoft environments | Email, Google, GitHub |
+| **Local & Social** | Individual developers, non-Microsoft environments | Email, GitHub |
 
 ## Microsoft Entra ID
 
-Use your existing Microsoft work or school account for single sign-on.
+Sign in with a Microsoft work or school account.
 
 ### Benefits
 
 | Feature | Description |
 |---------|-------------|
-| **Single Sign-On** | Use your existing Microsoft credentials |
+| **Your work or school account** | Use the Microsoft work or school account you already have |
 | **Centralized Management** | IT admins control access through Azure AD |
 | **MFA Support** | Leverage your organization's MFA policies |
-| **Compliance** | Meet enterprise security requirements |
 
 ### Supported Accounts
 
@@ -42,7 +41,6 @@ Create a dedicated DeepCube account or sign in with a social provider.
 | Provider | Description |
 |----------|-------------|
 | **Email** | Create account with email and password |
-| **Google** | Sign in with Google account |
 | **GitHub** | Sign in with GitHub account |
 
 ### Why Choose Local/Social
@@ -50,7 +48,7 @@ Create a dedicated DeepCube account or sign in with a social provider.
 | Feature | Description |
 |---------|-------------|
 | **No IT dependency** | Set up without enterprise infrastructure |
-| **Quick start** | Create account in minutes |
+| **Quick start** | Create an account |
 | **Flexible** | Use personal or work email |
 
 ## Switching Login Methods
@@ -68,7 +66,7 @@ Both authentication methods include:
 - Encrypted connections (TLS 1.2+)
 - Session management
 - API key authentication for applications
-- Audit logging
+- Audit logging: we record which views and traces each user opens, and each ruling and proposal action
 
 ## Next Steps
 

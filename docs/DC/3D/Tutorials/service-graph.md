@@ -166,7 +166,7 @@ Use what you've learned for:
 | 6 | Asked about pressure | Got a ranked list of services by load and risk |
 | 7 | Explored patterns up close | Recognized fan-out, fan-in, and chain architectures |
 
-**Your architecture, visible and understandable in minutes instead of hours of documentation digging.**
+**Your architecture, visible and understandable without digging through documentation.**
 
 ## Related
 

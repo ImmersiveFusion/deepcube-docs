@@ -17,7 +17,7 @@ All you need is your **OTLP endpoint** and **API key**:
 
     Nothing arriving? See [Nothing arriving?](#nothing-arriving).
 
-Get your API key by logging in at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }, then go to **Administration > Grids** and click **Instrument** on your Grid.
+Get your API key by logging in at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }, then go to **Administration > Grids** and click **Instrument** on your Grid.
 
 ### Environment Variables
 
@@ -171,7 +171,7 @@ All three signal types are sent to the same OTLP endpoint. DeepCube correlates t
 After deploying your instrumented application:
 
 1. Generate some traffic by making a few requests to your application
-2. Open [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" } and select your Grid
+2. Open [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" } and select your Grid
 3. Click **Enter** to open the DeepCube experience
 4. You should see your service and its telemetry data within a few minutes
 

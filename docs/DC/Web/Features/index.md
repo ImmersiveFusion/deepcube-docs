@@ -2,7 +2,7 @@
 
 {!template/subscription-required.mdp!}
 
-DeepCube Web provides browser-based access to your application telemetry at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }. The following features are available across all supported browsers.
+DeepCube Web provides browser-based access to your application telemetry at [web.deepcube.ai](https://web.deepcube.ai){ target="_blank" }. The following features are available across all supported browsers.
 
 ## Observability
 
@@ -176,7 +176,7 @@ Earn badges as you reach platform milestones - from creating your first grid to 
 
 DeepCube Web supports multiple sign-in methods:
 
-- **Entra ID** (Azure AD) - Enterprise single sign-on
+- **Entra ID**: sign in with a Microsoft work or school account
 - **GitHub** - Sign in with your GitHub account
 - **Local Account** - Email and password
 

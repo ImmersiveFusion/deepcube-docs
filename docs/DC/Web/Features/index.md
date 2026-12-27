@@ -4,6 +4,8 @@
 
 DeepCube Web provides browser-based access to your application telemetry at [portal.deepcube.ai](https://portal.deepcube.ai){ target="_blank" }. The following features are available across all supported browsers.
 
+Tessa, the AI Assistant, is not part of DeepCube Web. She is in the [DeepCube desktop app](../../3D/Overview/ai-assistant.md) and [DeepCube Studio](../../Studio/index.md).
+
 ## Observability
 
 | Feature | Description |
@@ -12,14 +14,6 @@ DeepCube Web provides browser-based access to your application telemetry at [por
 | **[Trace Analysis](#trace-analysis)** | Waterfall, flame graph, and network graph views with detailed span inspection |
 | **[Log Search](#log-search)** | Full-text log search with structured filtering |
 | **[Snapshot](snapshot.md)** | Which services sent traces at the end of the selected time range, beside the summary charts |
-
-## AI Assistant
-
-| Feature | Description |
-|---------|-------------|
-| **[Tessa Chat](#tessa)** | Streaming AI chat for diagnostics, root cause analysis, and guided troubleshooting |
-| **[Voice Interaction](#tessa)** | Hands-free voice input for Tessa queries |
-| **[Vision Support](#tessa)** | Send screenshots and images to Tessa for visual analysis |
 
 ## Platform Management
 
@@ -86,18 +80,6 @@ Search and filter logs with support for:
 - Full-text search across log messages
 - Structured field filtering (severity, service, timestamp)
 - Correlation with traces and spans
-
-### Tessa
-
-Tessa is the AI Assistant built into DeepCube Web, providing intelligent diagnostics through natural conversation.
-
-- **Streaming Chat** - Real-time responses with live-streamed output
-- **Voice Input** - Speak your questions for hands-free troubleshooting
-- **Vision** - Attach screenshots or images for visual analysis alongside telemetry data
-- **Context-Aware** - Tessa understands your current grid, traces, and application topology
-
-!!! tip "Getting started with Tessa"
-    Open the chat panel from any page and ask a question in plain language. Tessa has access to your traces, logs, and metrics within the current grid.
 
 ### Grid Management
 

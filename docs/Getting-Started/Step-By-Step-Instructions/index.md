@@ -10,7 +10,7 @@ This walkthrough takes you from signing in to seeing your own application's tele
 Choose how you want to sign in. All three reach the same product; the difference is only which identity you bring.
 
 - **Email** or **GitHub**: for individual developers. You land in the web app at **my.deepcube.ai**.
-- **Microsoft**: for organizations on Microsoft 365 or Entra ID, using work or school accounts and SSO. You land at **azure.deepcube.ai**.
+- **Microsoft**: for organizations on Microsoft 365 or Entra ID, using a Microsoft work or school account. You land at **azure.deepcube.ai**.
 
 Both hosts are the same application on the same backend; the address differs only by how you signed in, so bookmark whichever one you land on.
 

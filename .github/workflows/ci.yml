@@ -75,6 +75,13 @@ jobs:
       - name: Build site
         run: mkdocs build --strict -d site/public
 
+      # Every served PDF, Office file, image and SVG may carry only approved
+      # values in its metadata fields: empty, the company name, or a reviewed
+      # entry in scripts/file-metadata-allow.txt (stored as a hash). The same
+      # check runs on immersivefusion.com and deepcube.ai.
+      - name: Served files' metadata fields
+        run: python scripts/check-file-metadata.py site/public scripts/file-metadata-allow.txt
+
       # The parse pass proves the source is valid. This proves the page actually
       # SERVES it, whatever the cause of a divergence.
       # Three passes. The third is the one that matters: it fails any page

@@ -1,0 +1,3 @@
+# Reviewed metadata values on served files (scripts/check-file-metadata.py). One per line: <path> <field> <sha256>.
+# The hash is sha256("<path>|<field>|<value>"); the value itself is never written here. Add a line only after checking
+# the value with exiftool and confirming it is a tool or a licensed third-party credit, not a person at the company.

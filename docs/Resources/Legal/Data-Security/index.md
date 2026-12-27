@@ -26,7 +26,7 @@ The companies that process data for us are listed on our [Subprocessors](https:/
 ## Logs, retention and deletion
 
 - Application logs are kept 90 days, with IP masking in Azure Application Insights.
-- Telemetry is deleted at the end of your plan's retention period.
+- Traces and logs are deleted at the end of your plan's retention period.
 - Deleted data stays in encrypted backups until they expire, within 12 months. We do not use it, and if we restore a backup we delete it again.
 
 ## Incidents and vulnerabilities
@@ -46,7 +46,7 @@ We do not have a SOC 2 report or any other independent audit report.
 
 ## Your part
 
-Do not send payment card numbers, Social Security numbers, health records, passwords or authentication tokens, or other sensitive personal information in your telemetry. Use attribute filtering to remove sensitive data before export.
+Do not send payment card numbers, Social Security numbers, health records, passwords or authentication tokens, or other sensitive personal information in your telemetry. Remove sensitive data in your OpenTelemetry SDK or Collector before you export it.
 
 ## Contact
 

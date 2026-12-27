@@ -19,7 +19,6 @@ each plan does.
 | **Visualization** | | | | |
 | DeepCube Web | :material-check: | :material-check: | :material-check: | :material-check: |
 | DeepCube | :material-check: | :material-check: | :material-check: | :material-check: |
-| **Throughput** | 50/sec | 200/sec | 1,000/sec | 2,000/sec |
 | **Data Retention** | 7 days | 30 days | 90 days | 365 days |
 | **AI (Tessa)** | 7 queries/day | 35 queries/day | Large daily budget + Code Fix | Large daily budget + Code Fix + Infra |
 | **Support** | Discord | Chat/Email | Chat/Email/Phone | Chat/Email/Phone |
@@ -27,8 +26,6 @@ each plan does.
 | **Dedicated Success Rep** | :material-close: | :material-close: | :material-check: | :material-check: |
 | **Professional Consulting** | :material-close: | :material-close: | :material-check: | :material-check: |
 | **Early Access Features** | :material-close: | :material-close: | :material-close: | :material-check: |
-
-*Throughput = traces + logs per second*
 
 *Availability targets are not a service level agreement. Visualize is the one exception: its contractual commitment is 99.0%, with service credits. Your subscription terms are in the [Subscription Agreement](https://immersivefusion.com/legal/){ target="_blank" }.*
 
@@ -42,7 +39,6 @@ Experience application immersion with zero risk, allowing you to gain valuable i
 
 - Free forever trial
 - Shared infrastructure
-- 50 traces + logs per second
 - 7 days data retention
 - 7 AI Assistant queries per day
 - Community support via Discord
@@ -53,7 +49,6 @@ Enhance your application immersion capabilities with expanded availability and c
 
 - Shared infrastructure
 - 99% availability target; the contractual commitment is 99.0%, with service credits
-- 200 traces + logs per second
 - 30 days data retention
 - 35 AI Assistant queries per day
 - Chat and email support
@@ -64,7 +59,6 @@ Improve your application visualization capabilities by incorporating historical 
 
 - Dedicated infrastructure
 - 99.9% availability target
-- 1,000 traces + logs per second
 - 90 days data retention
 - Large daily AI Assistant budget + Code Fix
 - Phone support
@@ -77,7 +71,6 @@ Elevate your application monitoring and management with the stability, scalabili
 
 - Dedicated infrastructure
 - 99.99% availability target
-- 2,000 traces + logs per second
 - 365 days data retention
 - Large daily AI Assistant budget + Code Fix + Infra
 - Phone support
@@ -127,7 +120,6 @@ Downgrade at the end of your billing cycle:
 
     - Your node count meets the new plan's minimum
     - Data retention meets your requirements
-    - Throughput limits accommodate your traffic
 
 ## Availability
 

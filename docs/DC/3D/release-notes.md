@@ -6,6 +6,27 @@ description: Version history for DeepCube&trade;, newest first. Entries keep the
 
 ## Version History
 
+### 1.30.1 <small>December 31, 2026</small> { id="1.30.1" }
+
+**Introduction:**
+
+Everything since 1.29.0 is in this update (1.30.0 was not released on Steam). Tessa keeps up with where you are standing, and the chat window tells you what it is doing while it opens.
+
+**Improvements:**
+
+- **You Are Where the Label Says**: The on-screen label names the platform you are standing on, and Tessa knows when you have moved.
+- **The Chat Says What It Is Doing**: While the chat opens you see a message instead of an empty panel, and if it cannot load, it tells you what to do.
+- **A Named Access Token**: On the web's **Personal access tokens** page, the 3D app's live connection now shows as **DeepCube 3D: Live Telemetry**, with the grid's name.
+
+**Bug Fixes:**
+
+- Fixed Tessa calling a phantom healthy. She is now told that a phantom is not healthy and that requests or messages are being lost there.
+- Fixed Tessa saying she could not move you after she had taken you to a service.
+
+**Known Issues:**
+
+- The known issues listed for [1.27.0](#1.27.0) still apply, except that dialogs are no longer drawn under the chat window.
+
 ### 1.29.0 <small>December 22, 2026</small> { id="1.29.0" }
 
 **Introduction:**

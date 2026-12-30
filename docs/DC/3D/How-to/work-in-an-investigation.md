@@ -19,7 +19,7 @@ This guide shows how to open an investigation in DeepCube, rule on the nodes you
 1. **Click Investigations** on the right of the screen, or press `I` when you are not typing. If no investigation is open, the chat opens and lists the ones on this grid.
 
     If one is already open, type `/investigations` in the chat to see the list.
-2. **Type `/investigations use 2`** in the chat to open number 2 in the list.
+2. **Type `/investigations use <n>`** in the chat, where `<n>` is the number in the list. For example, `/investigations use 2` opens number 2.
 
     If the one you need is not there, type `/investigations new Checkout is slow` to create an investigation called "Checkout is slow" and open it.
 
@@ -29,7 +29,7 @@ The investigation panel opens. On a node, it shows the node's name and the rulin
 
 1. **Click the node** to go to it. The panel moves there with you.
 2. **Write what you saw** in **Why**. You can leave it empty to rule a node out, but not to confirm a cause. Finish before you click another node: your text is cleared when the panel moves.
-3. **Choose Rule out… or Confirm as cause….** A card shows the node, the investigation and your reason, and says that **Allow** records the ruling under your name.
+3. **Choose Rule out… or Confirm as cause….** A card shows the node, the investigation and your reason.
 4. **Choose Allow** to record the ruling under your name, or **Deny** to record nothing.
 
 **Verification:** after **Allow**, the panel shrinks to the small one, the chat says what you ruled, and the nameplate of a node you ruled out starts with **Ruled out**. The marks belong to the open investigation, so they change when you open another and go when you leave.
@@ -49,9 +49,12 @@ When you walk away from a node, the panel shrinks to the small one until you rea
 
 ## Pick up where you left off
 
-1. **Enter the grid again.** DeepCube takes you back to the platform you were on. If you had not left the investigation, it opens again too, with the panel on that node. Wait where you are until DeepCube moves you. If you walk off first, it leaves you where you are.
-2. **Ask Tessa** "What have we ruled out, and where was I?" to catch up. She knows which investigation you have open.
-3. **Ask Tessa** "Take me back" to return to the platform you were on before this one.
+**Enter the grid again.** DeepCube takes you back to the platform you were on. If you had not left the investigation, it opens again too, with the panel on that node. Wait where you are until DeepCube moves you. If you walk off first, it leaves you where you are.
+
+Then, if you want to:
+
+- **To catch up,** ask Tessa, the AI assistant, "What have we ruled out, and where was I?" She knows which investigation you have open.
+- **To return to the platform you were on before this one,** ask Tessa "Take me back".
 
 ## Common problems
 

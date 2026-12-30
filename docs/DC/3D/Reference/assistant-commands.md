@@ -35,7 +35,7 @@ These work in the chat, in a grid. For the steps, see [Work in an investigation]
 | Command | Effect |
 |---------|--------|
 | `/investigations` | List the grid's investigations, numbered, up to 30 |
-| `/investigations use <n>` | Open number `<n>`. List the investigations first, and again after creating one, because the numbers move |
+| `/investigations use <n>` | Open investigation number `<n>` from the list. Numbers can change after one is created |
 | `/investigations new <name>` | Create an investigation and open it |
 | `/investigations clear` | Leave the open investigation |
 | `/rulings` | List the open investigation's rulings: the node, the ruling, who made it and when |
@@ -44,7 +44,7 @@ These work in the chat, in a grid. For the steps, see [Work in an investigation]
 | `/rule-out [node] [why]` | Rule a node out. Uses the node you last stood on if you name none |
 | `/confirm-cause [node] <why>` | Confirm a node as the cause. The reason is required, up to 1,000 characters |
 
-`/rule-out` and `/confirm-cause` show the same card as the panel, and record nothing until you choose **Allow**. Name a node by its full id, for example `service:orders`.
+`/rule-out` and `/confirm-cause` show the same card as the panel, and record nothing until you choose **Allow**. Name a node by its full id, for example `service:orders`. Ruling requires a grid role that can make rulings.
 
 ## Memory
 

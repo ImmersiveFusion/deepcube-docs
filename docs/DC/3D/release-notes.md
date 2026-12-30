@@ -16,7 +16,7 @@ Everything since 1.29.0 is in this update (1.30.0 was not released on Steam). Te
 
 - **You Are Where the Label Says**: The on-screen label names the platform you are standing on, and Tessa knows when you have moved.
 - **The Chat Says What It Is Doing**: While the chat opens you see a message instead of an empty panel, and if it cannot load, it tells you what to do.
-- **A Named Access Token**: On the web's **Personal access tokens** page, the 3D app's live connection now shows as **DeepCube 3D: Live Telemetry**, with the grid's name.
+- **A Named Access Token**: On the **Personal access tokens** page in DeepCube Web, the 3D app's live connection now shows as **DeepCube 3D: Live Telemetry**, with the grid's name.
 
 **Bug Fixes:**
 
@@ -25,7 +25,7 @@ Everything since 1.29.0 is in this update (1.30.0 was not released on Steam). Te
 
 **Known Issues:**
 
-- The known issues listed for [1.27.0](#1.27.0) still apply, except that dialogs are no longer drawn under the chat window.
+- The known issues listed for [1.27.0](#1.27.0) still apply, except that dialogs are no longer drawn under the chat window, and the **Where am I** banner now names the platform you are standing on. It can still cut off long names.
 
 ### 1.29.0 <small>December 22, 2026</small> { id="1.29.0" }
 
@@ -35,8 +35,8 @@ Everything since 1.27.2 is in this update (1.28.0 and 1.28.1 were not released).
 
 **New Features:**
 
-- **Investigations in DeepCube**: Click **Investigations**, or press `I`, to open an investigation from the grid, then rule services out or confirm the cause on the node where you stand. **Leave investigation** closes it without changing anything, and entering the grid again takes you back to your platform and the investigation you had open. See [Work in an investigation](How-to/work-in-an-investigation.md).
-- **Investigation Commands**: `/investigations` lists, opens (`use`), creates (`new`) and closes (`clear`) investigations, `/rulings` lists what has been ruled, and `/rule-out` and `/confirm-cause` rule from the chat. See [Investigation commands](Reference/assistant-commands.md#investigation-commands).
+- **Investigations in DeepCube**: Click **Investigations**, or press `I`, to open an investigation from the grid, then rule services out or confirm the cause on the node where you stand. **Leave investigation** closes it without changing anything. Entering the grid again takes you back to your platform, and reopens the investigation if you had not left it. See [Work in an investigation](How-to/work-in-an-investigation.md).
+- **Investigation Commands**: `/investigations` lists, opens (`use`), creates (`new`) and leaves (`clear`) investigations, `/rulings` lists what has been ruled, and `/rule-out` and `/confirm-cause` rule from the chat. See [Investigation commands](Reference/assistant-commands.md#investigation-commands).
 
 **Improvements:**
 

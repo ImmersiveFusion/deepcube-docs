@@ -46,6 +46,10 @@ The arrow keys move as well, and do the same as `W`, `A`, `S` and `D`.
 |--------|------|-------------|--------|
 | Traces & Logs Camera View | `M` | Switch to the grid | |
 | Services & Dependencies Camera View | `N` | Switch to the service graph | |
+| Investigations | `I` | Show the open investigation, or list them in the chat when none is open | |
+
+!!! tip "Walk with the chat open"
+    Your keys go to whatever you clicked last. Click anywhere outside the chat to move, and click in the chat to type.
 
 ### General
 

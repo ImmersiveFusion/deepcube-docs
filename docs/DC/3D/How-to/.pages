@@ -3,6 +3,7 @@ arrange:
     - index.md
     - investigate-a-trace.md
     - read-the-service-graph.md
+    - work-in-an-investigation.md
     - use-pro-tips.md
     - assistant-voice.md
     - assistant-vision.md
